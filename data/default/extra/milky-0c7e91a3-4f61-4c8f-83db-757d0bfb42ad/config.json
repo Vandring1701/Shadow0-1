@@ -1,0 +1,37 @@
+{
+    "configVersion": 3,
+    "protocol": {
+        "uin": 3932924473,
+        "password": "",
+        "os": "Linux",
+        "version": "46494",
+        "signApiUrl": "https://sealsignv3.sealdice.com",
+        "pcLagrangeSignToken": "placeholder",
+        "androidUseLegacySign": false
+    },
+    "milky": {
+        "http": {
+            "host": "127.0.0.1",
+            "port": 63130,
+            "prefix": "",
+            "accessToken": "74cb5bc5-de91-4c34-a6f6-0bf613a9961f",
+            "corsOrigins": []
+        },
+        "webhook": {
+            "endpoints": []
+        },
+        "reportSelfMessage": true,
+        "preloadContacts": false,
+        "ffmpegPath": ""
+    },
+    "logging": {
+        "ansiLevel": "ANSI256",
+        "coreLogLevel": "DEBUG"
+    },
+    "security": {
+        "skipOnLaunchListenAddressCheck": false
+    },
+    "debug": {
+        "enableFaceDetailsApi": false
+    }
+}

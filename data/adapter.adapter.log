@@ -1,0 +1,1432 @@
+2026-11-23T20:14:13.600+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/restapi.go:412	Failed to unmarshal send group message response: API call failed: Internal server error
+github.com/Szzrain/Milky-go-sdk.(*Session).SendGroupMessage
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/restapi.go:412
+sealdice-core/dice.(*PlatformAdapterMilky).SendToGroup
+	sealdice-core/dice/platform_adapter_milky.go:943
+sealdice-core/dice.replyGroupRawNoCheck
+	sealdice-core/dice/im_helpers.go:465
+sealdice-core/dice.ReplyGroupRaw
+	sealdice-core/dice/im_helpers.go:441
+sealdice-core/dice.ReplyGroup
+	sealdice-core/dice/im_helpers.go:470
+sealdice-core/dice.(*IMSession).OnGroupJoined.func1
+	sealdice-core/dice/im_session.go:1689
+2026-11-23T20:51:18.427+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/restapi.go:412	Failed to unmarshal send group message response: API call failed: Internal server error
+github.com/Szzrain/Milky-go-sdk.(*Session).SendGroupMessage
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/restapi.go:412
+sealdice-core/dice.(*PlatformAdapterMilky).SendToGroup
+	sealdice-core/dice/platform_adapter_milky.go:943
+sealdice-core/dice.replyGroupRawNoCheck
+	sealdice-core/dice/im_helpers.go:465
+sealdice-core/dice.ReplyGroupRaw
+	sealdice-core/dice/im_helpers.go:441
+sealdice-core/dice.ReplyGroup
+	sealdice-core/dice/im_helpers.go:470
+sealdice-core/dice.(*IMSession).OnGroupJoined.func1
+	sealdice-core/dice/im_session.go:1689
+2026-11-23T22:45:00.702+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:332	closing listening channel
+2026-11-23T22:45:00.703+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:339	sending close frame
+2026-11-23T22:45:01.703+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:351	closing gateway websocket
+2026-11-23T22:49:24.636+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:50385/event, dial tcp 127.0.0.1:50385: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+sealdice-core/dice.(*PlatformAdapterMilky).Serve
+	sealdice-core/dice/platform_adapter_milky.go:425
+sealdice-core/dice.ServeMilkyBuiltIn.func1
+	sealdice-core/dice/platform_adapter_milky_helper.go:249
+2026-11-23T22:50:07.325+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:61922/event, dial tcp 127.0.0.1:61922: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+sealdice-core/dice.(*PlatformAdapterMilky).Serve
+	sealdice-core/dice/platform_adapter_milky.go:425
+sealdice-core/dice.ServeMilkyBuiltIn.func1
+	sealdice-core/dice/platform_adapter_milky_helper.go:249
+2026-11-24T14:14:22.084+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:332	closing listening channel
+2026-11-24T14:14:22.084+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:339	sending close frame
+2026-11-24T14:14:23.086+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:351	closing gateway websocket
+2026-11-24T19:56:57.719+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/restapi.go:412	Failed to unmarshal send group message response: API call failed: Internal server error
+github.com/Szzrain/Milky-go-sdk.(*Session).SendGroupMessage
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/restapi.go:412
+sealdice-core/dice.(*PlatformAdapterMilky).SendToGroup
+	sealdice-core/dice/platform_adapter_milky.go:943
+sealdice-core/dice.replyGroupRawNoCheck
+	sealdice-core/dice/im_helpers.go:465
+sealdice-core/dice.ReplyGroupRaw
+	sealdice-core/dice/im_helpers.go:441
+sealdice-core/dice.ReplyGroup
+	sealdice-core/dice/im_helpers.go:470
+sealdice-core/dice.(*IMSession).OnGroupJoined.func1
+	sealdice-core/dice/im_session.go:1689
+2026-11-24T21:27:57.465+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:332	closing listening channel
+2026-11-24T21:27:57.493+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:339	sending close frame
+2026-11-24T21:27:58.512+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:351	closing gateway websocket
+2026-11-24T22:47:38.780+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:332	closing listening channel
+2026-11-24T22:47:38.783+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:339	sending close frame
+2026-11-24T22:47:39.785+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:351	closing gateway websocket
+2026-11-24T22:49:00.228+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:332	closing listening channel
+2026-11-24T22:49:00.228+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:339	sending close frame
+2026-11-24T22:49:01.229+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:351	closing gateway websocket
+2026-11-25T00:49:51.072+0800	WARN	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:118	error reading from gateway ws://127.0.0.1:55483/event websocket, read tcp 127.0.0.1:55496->127.0.0.1:55483: wsarecv: An existing connection was forcibly closed by the remote host.
+2026-11-25T00:49:51.096+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:332	closing listening channel
+2026-11-25T00:49:51.097+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:339	sending close frame
+2026-11-25T00:49:51.097+0800	WARN	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:346	error closing websocket, write tcp 127.0.0.1:55496->127.0.0.1:55483: wsasend: An existing connection was forcibly closed by the remote host.
+2026-11-25T00:49:52.098+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:351	closing gateway websocket
+2026-11-25T00:49:52.099+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:126	calling reconnect() now
+2026-11-25T00:49:52.100+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T00:49:52.101+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:49:52.102+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:49:53.103+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T00:49:53.103+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:49:53.104+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:49:55.105+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T00:49:55.106+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:49:55.107+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:49:59.107+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T00:49:59.109+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:49:59.109+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:50:07.110+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T00:50:07.110+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:50:07.111+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:50:23.112+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T00:50:23.114+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:50:23.115+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:50:55.116+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T00:50:55.117+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:50:55.118+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:51:59.121+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T00:51:59.122+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:51:59.122+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:54:07.129+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T00:54:07.130+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:54:07.130+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:58:23.147+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T00:58:23.148+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T00:58:23.149+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T01:06:55.174+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T01:06:55.175+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T01:06:55.175+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T01:16:55.187+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T01:16:55.188+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T01:16:55.189+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T01:26:55.218+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T01:26:55.219+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T01:26:55.220+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T01:36:55.251+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T01:36:55.252+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T01:36:55.253+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T01:46:55.268+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T01:46:55.269+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T01:46:55.270+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T01:56:55.296+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T01:56:55.299+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T01:56:55.301+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T02:06:55.324+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T02:06:55.338+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T02:06:55.340+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T02:16:55.374+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T02:16:55.375+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T02:16:55.376+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T02:26:55.405+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T02:26:55.407+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T02:26:55.408+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T02:36:55.435+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T02:36:55.436+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T02:36:55.436+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T02:46:55.460+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T02:46:55.461+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T02:46:55.462+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T02:56:55.475+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T02:56:55.476+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T02:56:55.476+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T03:06:55.513+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T03:06:55.516+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T03:06:55.516+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T03:16:55.530+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T03:16:55.532+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T03:16:55.532+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T03:26:55.555+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T03:26:55.557+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T03:26:55.557+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T03:36:55.583+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T03:36:55.584+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T03:36:55.585+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T03:46:55.600+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T03:46:55.601+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T03:46:55.601+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T03:56:55.639+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T03:56:55.641+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T03:56:55.641+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:06:55.657+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:06:55.658+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:06:55.659+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:13:29.946+0800	WARN	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:118	error reading from gateway ws://127.0.0.1:57635/event websocket, read tcp 127.0.0.1:57647->127.0.0.1:57635: wsarecv: An existing connection was forcibly closed by the remote host.
+2026-11-25T04:13:29.961+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:332	closing listening channel
+2026-11-25T04:13:29.963+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:339	sending close frame
+2026-11-25T04:13:29.965+0800	WARN	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:346	error closing websocket, write tcp 127.0.0.1:57647->127.0.0.1:57635: wsasend: An existing connection was forcibly closed by the remote host.
+2026-11-25T04:13:30.968+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:351	closing gateway websocket
+2026-11-25T04:13:30.968+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:126	calling reconnect() now
+2026-11-25T04:13:30.968+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:13:30.970+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:13:30.971+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:13:31.971+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:13:31.973+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:13:31.973+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:13:33.974+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:13:33.976+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:13:33.976+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:13:37.978+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:13:37.978+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:13:37.979+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:13:45.980+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:13:45.981+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:13:45.982+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:14:01.985+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:14:01.986+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:14:01.986+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:14:33.990+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:14:33.991+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:14:33.992+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:15:37.998+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:15:38.000+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:15:38.000+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:16:55.686+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:16:55.687+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:16:55.688+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:17:46.009+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:17:46.010+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:17:46.011+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:22:02.026+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:22:02.027+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:22:02.028+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:26:55.716+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:26:55.717+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:26:55.717+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:30:34.044+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:30:34.045+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:30:34.046+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:36:55.728+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:36:55.730+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:36:55.730+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:40:34.061+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:40:34.062+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:40:34.063+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:46:55.753+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:46:55.755+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:46:55.755+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:50:34.085+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:50:34.087+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:50:34.087+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:56:55.777+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T04:56:55.778+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T04:56:55.779+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:00:34.114+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T05:00:34.116+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:00:34.116+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:06:55.814+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T05:06:55.814+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:06:55.815+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:10:34.147+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T05:10:34.148+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:10:34.148+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:16:55.836+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T05:16:55.838+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:16:55.838+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:20:34.170+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T05:20:34.172+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:20:34.172+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:26:55.863+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T05:26:55.864+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:26:55.864+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:30:34.191+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T05:30:34.193+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:30:34.194+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:36:55.877+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T05:36:55.878+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:36:55.878+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:40:34.213+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T05:40:34.214+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:40:34.215+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:46:55.907+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T05:46:55.908+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:46:55.908+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:50:34.245+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T05:50:34.247+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:50:34.247+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:56:55.944+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T05:56:55.946+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T05:56:55.946+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:00:34.275+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T06:00:34.276+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:00:34.277+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:06:55.960+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T06:06:55.961+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:06:55.961+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:10:34.292+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T06:10:34.293+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:10:34.294+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:16:55.985+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T06:16:55.987+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:16:55.987+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:20:34.325+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T06:20:34.327+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:20:34.327+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:26:56.022+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T06:26:56.024+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:26:56.024+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:30:34.355+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T06:30:34.357+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:30:34.357+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:36:56.040+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T06:36:56.041+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:36:56.042+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:40:34.370+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T06:40:34.372+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:40:34.372+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:46:56.060+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T06:46:56.062+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:46:56.062+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:50:34.401+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T06:50:34.402+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:50:34.403+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:56:56.095+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T06:56:56.096+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T06:56:56.096+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:00:34.432+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T07:00:34.434+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:00:34.435+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:06:56.118+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T07:06:56.120+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:06:56.120+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:10:34.452+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T07:10:34.453+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:10:34.454+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:16:56.136+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T07:16:56.137+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:16:56.138+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:20:34.470+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T07:20:34.472+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:20:34.472+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:26:56.167+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T07:26:56.169+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:26:56.170+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:30:34.501+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T07:30:34.502+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:30:34.503+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:36:56.198+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T07:36:56.199+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:36:56.200+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:40:34.535+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T07:40:34.537+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:40:34.538+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:46:56.222+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T07:46:56.224+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:46:56.224+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:50:34.560+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T07:50:34.562+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:50:34.562+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:56:56.252+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T07:56:56.253+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T07:56:56.254+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:00:34.584+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T08:00:34.585+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:00:34.586+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:06:56.265+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T08:06:56.267+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:06:56.267+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:10:34.604+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T08:10:34.605+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:10:34.606+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:16:56.301+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T08:16:56.302+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:16:56.302+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:20:34.637+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T08:20:34.638+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:20:34.639+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:26:56.322+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T08:26:56.324+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:26:56.324+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:30:34.654+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T08:30:34.655+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:30:34.656+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:36:56.340+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T08:36:56.341+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:36:56.342+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:40:34.678+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T08:40:34.679+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:40:34.680+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:46:56.371+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T08:46:56.372+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:46:56.372+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:50:34.705+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T08:50:34.707+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:50:34.707+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:56:56.399+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T08:56:56.400+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T08:56:56.400+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:00:34.740+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T09:00:34.741+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:00:34.742+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:06:56.430+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T09:06:56.432+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:06:56.432+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:10:34.765+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T09:10:34.767+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:10:34.767+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:16:56.446+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T09:16:56.448+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:16:56.448+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:20:34.781+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T09:20:34.782+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:20:34.782+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:26:56.477+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T09:26:56.478+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:26:56.479+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:30:34.815+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T09:30:34.816+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:30:34.817+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:36:56.498+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T09:36:56.502+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:55483/event, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:36:56.504+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:55483: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:40:34.836+0800	INFO	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:293	trying to reconnect to gateway
+2026-11-25T09:40:34.852+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:68	error connecting to gateway ws://127.0.0.1:57635/event, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).Open
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:68
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:295
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127
+2026-11-25T09:40:34.856+0800	ERROR	adapter.adapter	Milky-go-sdk@v1.1.0/wsapi.go:308	error reconnecting to gateway, dial tcp 127.0.0.1:57635: connectex: No connection could be made because the target machine actively refused it.
+github.com/Szzrain/Milky-go-sdk.(*Session).reconnect
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:308
+github.com/Szzrain/Milky-go-sdk.(*Session).listen
+	github.com/Szzrain/Milky-go-sdk@v1.1.0/wsapi.go:127

@@ -1,0 +1,201 @@
+imSession:
+    endPoints:
+        - baseInfo:
+            id: 0c7e91a3-4f61-4c8f-83db-757d0bfb42ad
+            nickname: Phillip Graves
+            state: 1
+            userId: QQ:3932924473
+            groupNum: 0
+            cmdExecutedNum: 16
+            cmdExecutedLastTime: 1795541185
+            onlineTotalTime: 0
+            platform: QQ
+            relWorkDir: extra/milky-0c7e91a3-4f61-4c8f-83db-757d0bfb42ad
+            enable: true
+            protocolType: milky
+            isPublic: false
+          adapter:
+            ws_gateway: ws://127.0.0.1:63130/event
+            rest_gateway: http://127.0.0.1:63130/api
+            token: 74cb5bc5-de91-4c34-a6f6-0bf613a9961f
+            ignore_friend_request: false
+            built_in_mode: yogurt
+deckList:
+    - enable: true
+      errText: ""
+      filename: data\decks\IELTS单词-于言诺.json
+      format: Dice!
+      formatVersion: 1
+      name: IELTS单词
+      updateUrls: []
+      etag: ""
+      cloud: false
+      storeID: ""
+    - enable: true
+      errText: ""
+      filename: data\decks\seal.json
+      format: Dice!
+      formatVersion: 1
+      name: SealDice内置牌堆
+      updateUrls: []
+      etag: ""
+      cloud: false
+      storeID: ""
+    - enable: true
+      errText: ""
+      filename: data\decks\卢恩符文-于言诺.json
+      format: Dice!
+      formatVersion: 1
+      name: 卢恩符文
+      updateUrls: []
+      etag: ""
+      cloud: false
+      storeID: ""
+    - enable: true
+      errText: ""
+      filename: data\decks\塔罗溯洄牌堆熊米优化版.json
+      format: Dice!
+      formatVersion: 1
+      name: 塔罗溯洄牌堆，熊米整理优化占卜体验版
+      updateUrls: []
+      etag: ""
+      cloud: false
+      storeID: ""
+    - enable: true
+      errText: ""
+      filename: data\decks\考研单词-于言诺.json
+      format: Dice!
+      formatVersion: 1
+      name: 考研单词
+      updateUrls: []
+      etag: ""
+      cloud: false
+      storeID: ""
+commandPrefix:
+    - '!'
+    - .
+    - 。
+    - /
+diceMasters:
+    - UI:1001
+configVersion: 1
+commandCompatibleMode: true
+lastSavedTime: 2026-11-25T09:35:43.0991754+08:00
+noticeIds:
+    - UI:1001
+onlyLogCommandInGroup: false
+onlyLogCommandInPrivate: false
+versionCode: 10300
+messageDelayRangeStart: 0
+messageDelayRangeEnd: 0.4
+workInQQChannel: true
+QQChannelAutoOn: false
+QQChannelLogMessage: false
+QQEnablePoke: true
+officialQQFileSendBase64: false
+officialQQUseMarkdown: false
+textCmdTrustOnly: true
+ignoreUnaddressedBotCmd: false
+UILogLimit: 0
+friendAddComment: ""
+customReplyConfigEnable: true
+autoReloginEnable: false
+refuseGroupInvite: false
+upgradeWindowId: ""
+upgradeEndpointId: ""
+botExtFreeSwitch: false
+botExitWithoutAt: false
+trustOnlyMode: false
+aliveNoticeEnable: false
+aliveNoticeValue: '@every 3h'
+replyDebugMode: false
+playerNameWrapEnable: true
+diceRandomMode: pcg
+VMVersionForReply: v1
+VMVersionForDeck: v2
+VMVersionForCustomText: v2
+VMVersionForMsg: v2
+name: default
+dataDir: data/default
+officialQQEnableIdentityMigration: false
+rateLimitEnabled: false
+personalReplenishRate: '@every 3s'
+groupReplenishRate: '@every 3s'
+personalBurst: 3
+groupBurst: 3
+quitInactiveThreshold: 0s
+quitInactiveNoticeSummaryMode: false
+quitInactiveBatchSize: 10
+quitInactiveBatchWait: 30
+defaultCocRuleIndex: 0
+maxExecuteTime: 12
+maxCocCardGen: 5
+cocCardMergeForward: false
+extDefaultSettings:
+    - name: coc7
+      autoActive: true
+      disabledCommand: {coc: false, en: false, li: false, rc/ra: false, rcv/rav: false, sc: false, setcoc: false, st: false, ti: false}
+    - name: deck
+      autoActive: true
+      disabledCommand: {draw: false}
+    - name: reply
+      autoActive: true
+      disabledCommand: {}
+    - name: dnd5e
+      autoActive: true
+      disabledCommand: {cast: false, dnd: false, init: false, rc: false, ri: false, ss: false, st: false, 死亡豁免: false, 长休: false}
+    - name: story
+      autoActive: true
+      disabledCommand: {modu: false, name: false, namednd: false, who: false}
+    - name: core
+      autoActive: true
+      disabledCommand: {team: false}
+    - name: log
+      autoActive: true
+      disabledCommand: {log: false, ob: false, sn: false, stat: false}
+    - name: fun
+      autoActive: true
+      disabledCommand: {'&': false, alias: false, check: false, drl: false, dx: false, ek: false, ekgen: false, gugu: false, jrrp: false, jsr: false, ping: false, rsr: false, send: false, text: false, welcome: false, ww: false}
+banList:
+    banBehaviorRefuseReply: true
+    banBehaviorRefuseInvite: true
+    banBehaviorQuitLastPlace: false
+    banBehaviorQuitPlaceImmediately: false
+    banBehaviorQuitIfAdmin: false
+    banBehaviorQuitIfAdminSilentIfNotAdmin: false
+    thresholdWarn: 100
+    thresholdBan: 200
+    autoBanMinutes: 720
+    scoreReducePerMinute: 1
+    scoreGroupMuted: 100
+    scoreGroupKicked: 200
+    scoreTooManyCommand: 100
+    helpMasterCooldownMinutes: 60
+    banNotifyIntervalMinutes: 20
+    jointScorePercentOfGroup: 0.5
+    jointScorePercentOfInviter: 0.3
+jsEnable: true
+disabledJsScripts: {}
+logSizeNoticeEnable: true
+LogSizeNoticeCount: 500
+mailEnable: false
+mailFrom: ""
+mailPassword: ""
+mailSmtp: ""
+newsMark: 4e81dde90990ffee0ecc64a57840521a
+enableCensor: false
+censorMode: 0
+censorThresholds: {}
+censorHandlers: {}
+censorScores: {}
+censorCaseSensitive: false
+censorMatchPinyin: false
+censorFilterRegexStr: ""
+publicDiceEnable: false
+publicDiceId: ""
+publicDiceName: ""
+publicDiceBrief: ""
+publicDiceNote: ""
+publicDiceAvatar: ""
+backendUrls: []
+disabledBackendUrls: []

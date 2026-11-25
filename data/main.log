@@ -1,0 +1,1721 @@
+2026-11-23T19:43:42.260+0800	INFO	main	sealdice-core/main.go:206	运行日志开始记录，海豹出现故障时可查看 data/main.log 与 data/panic.log 获取更多信息
+2026-11-23T19:43:42.260+0800	ERROR	main	sealdice-core/main.go:210	未读取到.env参数，若您未使用docker或第三方数据库，可安全忽略。
+main.main
+	sealdice-core/main.go:210
+runtime.main
+	runtime/proc.go:285
+2026-11-23T19:43:42.260+0800	INFO	main	sealdice-core/main.go:217	互斥锁采样率: 1/5
+2026-11-23T19:43:42.260+0800	INFO	main	sealdice-core/main.go:224	阻塞采样率: 1 every 5000ns
+2026-11-23T19:43:42.290+0800	INFO	main	sealdice-core/main.go:383	SealDice1.6.1+20260810当前工作路径: D:\software\SealDice\Shadow0-1
+2026-11-23T19:43:42.290+0800	INFO	main	sealdice-core/main.go:399	未检测到外置的UI资源文件，将使用内置资源启动UI
+2026-11-23T19:43:43.058+0800	INFO	main	dice/ext_reply.go:158	读取自定义回复配置:reply.yaml
+2026-11-23T19:43:43.061+0800	INFO	main	dice/config.go:2339	serve.yaml not found
+2026-11-23T19:43:43.061+0800	WARN	main	dice/config.go:2393	当前没有可用的平台账号，海豹将不会连接聊天平台，也无法收发消息。请检查账号设置或 serve.yaml 配置。
+2026-11-23T19:43:43.062+0800	INFO	main	dice/config.go:2048	未检测到自定义文本文件，即将进行创建。
+2026-11-23T19:43:43.064+0800	INFO	main	random/owner.go:341	[随机源] 当前使用 PCG（默认） 模式：算法=PCG（置换同余发生器）；标准/口径=通过 TestU01 BigCrush、PractRand 等主流随机性统计测试套件；特点=基于置换同余发生器（Permuted Congruential Generator, PCG）的随机算法，由计算机科学家 Melissa O'Neill 于 2014 年提出。通过状态推进与输出置换设计，兼顾生成速度与分布质量，已通过 TestU01 BigCrush、PractRand 等主流随机性统计测试套件，在多维分布均匀性上优于传统 rand() 等老式发生器。初始种子由运行时多维信息（时间戳、内存对象地址、进程 ID、调用栈等）混合生成，以保证启动时的不可预测性。非密码学安全，但骰点所需的统计均匀性已得到充分保证，且具备极高的吞吐能力，是多数场景下的推荐选择。
+2026-11-23T19:43:43.064+0800	INFO	main	dice/config.go:2396	开始读取 advanced.yaml
+2026-11-23T19:43:43.064+0800	INFO	main	dice/dice.go:368	js扩展支持：开启
+2026-11-23T19:43:43.069+0800	INFO	main	dice/dice_jsvm.go:681	已加载JS环境
+2026-11-23T19:43:43.070+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T19:43:43.073+0800	INFO	main	dice/ext_deck.go:623	从此目录加载牌堆: data/decks
+2026-11-23T19:43:43.076+0800	INFO	main	dice/ext_deck.go:625	加载完成，现有牌堆 1 个
+2026-11-23T19:43:43.077+0800	INFO	main	sealdice-core/main.go:513	未检测到任何帐号，请先到“帐号设置”进行添加
+2026-11-23T19:43:43.077+0800	INFO	main	sealdice-core/main.go:613	即将启动webui
+2026-11-23T19:43:43.077+0800	WARN	main	dice/dice_help.go:712	[帮助文档] 未找到索引 meta 文件(./cache/_help_cache/help_index_meta.json)，将视为缓存失效: open ./cache/_help_cache/help_index_meta.json: The system cannot find the path specified.
+2026-11-23T19:43:43.077+0800	WARN	main	dice/dice_help.go:163	[帮助文档] 检测到索引缓存不可信(metaTrusted=false)，删除旧索引 ./cache/_help_cache/_index 并准备全量重建
+2026-11-23T19:43:43.078+0800	INFO	main	dice/im_session.go:204	群组扩展初始化: UI-Group:2101, 扩展数 8 -> 8 (新激活 0)
+2026-11-23T19:43:43.079+0800	INFO	main	dice/dice_help.go:242	[帮助文档] 处理用户定义帮助文档组[文件夹]: 当前帮助文档加载进度: COC 50.00% (1/2)
+2026-11-23T19:43:43.769+0800	INFO	main	dice/dice_help.go:242	[帮助文档] 处理用户定义帮助文档组[文件夹]: 当前帮助文档加载进度: DND 100.00% (2/2)
+2026-11-23T19:43:45.287+0800	INFO	main	dice/dice_help.go:361	[帮助文档] 用户定义的帮助文档组已加载完成!
+2026-11-23T19:43:45.287+0800	INFO	main	dice/dice_help.go:362	[帮助文档] 正在处理指令相关（含插件）帮助文档组
+2026-11-23T19:43:45.311+0800	INFO	main	dice/dice_help.go:379	[帮助文档] 指令相关（含插件）帮助文档组已加载完成!
+2026-11-23T19:43:45.327+0800	INFO	main	dice/dice_help.go:382	帮助文档加载完毕，共耗费时间: 2.2478062s 共计加载条目:9351
+
+2026-11-23T19:43:59.532+0800	INFO	main	dice/platform_adapter_lagrange_helper.go:411	无法从云端获取SignInfo，即将读取本地缓存数据, 原因: Get "https://d1.sealdice.com/sealsign/signinfo.json?v=1795434236": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-11-23T19:43:59.532+0800	INFO	main	dice/platform_adapter_lagrange_helper.go:418	无法从本地缓存获取SignInfo，即将读取内置数据, 原因: GetFileAttributesEx data\default\extra\SignInfo.cache: The system cannot find the file specified.
+2026-11-23T19:43:59.532+0800	INFO	main	dice/platform_adapter_lagrange_helper.go:425	无法从内置数据获取SignInfo，请联系开发者上报问题, 原因: invalid character '}' looking for beginning of object key string
+2026-11-23T19:44:13.077+0800	INFO	main	dice/config.go:2605	自动保存
+2026-11-23T19:44:13.078+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 1ms | 配置文件 1ms | 群组/玩家 0ms (群1/1, 玩家0/1) | 属性 0ms | EP 0ms (0个)
+2026-11-23T19:44:39.019+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T19:44:44.520+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T19:44:57.024+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T19:44:58.025+0800	INFO	main	dice/platform_adapter_milky_helper.go:248	Milky 尝试连接
+2026-11-23T19:44:58.030+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T20:08:43.076+0800	INFO	main	dice/config.go:2605	自动保存
+2026-11-23T20:13:40.402+0800	INFO	main	dice/im_session.go:204	群组扩展初始化: PG-QQ:1621743346, 扩展数 8 -> 8 (新激活 0)
+2026-11-23T20:13:40.403+0800	INFO	main	dice/im_session.go:1443	收到<Vandring>(QQ:1621743346)的私聊消息: 我们已成功添加为好友，现在可以开始聊天啦～
+2026-11-23T20:13:43.076+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 0ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家0/1) | 属性 0ms | EP 0ms (1个)
+2026-11-23T20:14:11.240+0800	INFO	main	dice/im_session.go:1693	加入群组: <>(QQ-Group:4262046948)
+2026-11-23T20:14:11.240+0800	INFO	main	dice/im_session.go:204	群组扩展初始化: QQ-Group:4262046948, 扩展数 8 -> 8 (新激活 0)
+2026-11-23T20:14:11.240+0800	ERROR	main	dice/im_session.go:2737	未能发送来自QQ的通知：加入群组: <>(QQ-Group:4262046948)
+sealdice-core/dice.(*MsgContext).Notice.func1
+	sealdice-core/dice/im_session.go:2737
+2026-11-23T20:14:11.332+0800	INFO	main	dice/im_session.go:1307	自动激活: 发现无记录群组关闭彩虹六号畅享美好人生，打开使命召唤品味新鲜达芬(QQ-Group:1040821476)，因为已是群成员，所以自动激活，开启状态: true
+2026-11-23T20:14:11.332+0800	INFO	main	dice/im_session.go:204	群组扩展初始化: QQ-Group:1040821476, 扩展数 8 -> 8 (新激活 0)
+2026-11-23T20:14:11.332+0800	ERROR	main	dice/im_session.go:2737	未能发送来自QQ的通知：自动激活: 发现无记录群组关闭彩虹六号畅享美好人生，打开使命召唤品味新鲜达芬(QQ-Group:1040821476)，因为已是群成员，所以自动激活，开启状态: true
+sealdice-core/dice.(*MsgContext).Notice.func1
+	sealdice-core/dice/im_session.go:2737
+2026-11-23T20:14:11.334+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<饲养小猫>(QQ:2854202509)的消息: 用户： >🎉欢迎加入本群
+>💬请遵守本群规则
+2026-11-23T20:14:12.312+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: Iana
+2026-11-23T20:14:13.077+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 0ms | 配置文件 0ms | 群组/玩家 0ms (群2/2, 玩家0/2) | 属性 0ms | EP 0ms (1个)
+2026-11-23T20:14:13.240+0800	INFO	main	dice/im_session.go:1685	发送入群致辞，群: <>(QQ-Group:4262046948)
+2026-11-23T20:14:13.383+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:4262046948): <Shadow 0-1> 已经就绪。可通过.help查看手册
+[图:data/images/sealdice.png]
+COC/DND玩家可以使用.set coc/dnd在两种模式中切换
+已搭载自动重连，如遇风控不回可稍作等待
+2026-11-23T20:14:14.461+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: Eh……抱歉，大概是我太专注于代码了，找我有什么事吗？
+2026-11-23T20:14:18.922+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: ？
+2026-11-23T20:14:26.285+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 这个入群提示是什么东西
+2026-11-23T20:14:33.507+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息:  关闭入群提示 
+2026-11-23T20:14:34.838+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<饲养小猫>(QQ:2854202509)的消息: 用户： >🎉关闭成功
+>💬可点击下方按钮再次开启
+2026-11-23T20:14:34.982+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<饲养小猫>(QQ:2854202509)的消息: ฅ ̳͒•ˑ̫• ̳͒ฅ♡    Hi🌹 😿找不到指令？
+>🔊请点击下方菜单寻找指令吧
+2026-11-23T20:14:39.179+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 是我们以前整的猫
+2026-11-23T20:14:41.746+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-23T20:14:43.077+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 0ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家0/0) | 属性 0ms | EP 0ms (1个)
+2026-11-23T20:14:46.648+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 草
+2026-11-23T20:14:50.891+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: iana
+2026-11-23T20:14:52.681+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: Eh……抱歉，大概是我太专注于代码了，找我有什么事吗？
+2026-11-23T20:15:14.062+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .help
+2026-11-23T20:15:14.063+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 海豹核心 1.6.1+20260810
+官网: sealdice.com
+海豹群: 524364253
+========
+.help 骰点/骰主/协议/娱乐/跑团/扩展/查询/其他
+========
+一只海豹罢了
+2026-11-23T20:15:15.488+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 海豹核心 1.5.1-dev+20260704.0038079
+官网: sealdice.com
+海豹群: 524364253
+如需更多帮助，请联系Nienke Meijer本人获取Gemini权限。
+2026-11-23T20:15:15.630+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 海豹核心 1.5.1+20251010
+官网: sealdice.com
+海豹群: 524364253
+马丁内斯的警探，为你而来。
+2026-11-23T20:15:16.073+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 一些关键词和使用细节请见：
+https://docs.qq.com/doc/DTGdEZ2tJaHdyb0lm（维修人员施工现场，含豹骰通用手册）
+海豹警督的后勤和测试群：155741400
+2026-11-23T20:15:27.521+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 哦我这个能上来
+2026-11-23T20:15:31.255+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 虽然我还没写
+2026-11-23T20:15:43.077+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 0ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家1/5) | 属性 0ms | EP 0ms (1个)
+2026-11-23T20:51:13.481+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=group_not_loaded group_id=QQ-Group:2479687638 user_id=QQ:1499129531
+2026-11-23T20:51:15.846+0800	INFO	main	dice/im_session.go:1693	加入群组: <>(QQ-Group:2479687638)
+2026-11-23T20:51:15.846+0800	INFO	main	dice/im_session.go:204	群组扩展初始化: QQ-Group:2479687638, 扩展数 8 -> 8 (新激活 0)
+2026-11-23T20:51:15.846+0800	ERROR	main	dice/im_session.go:2737	未能发送来自QQ的通知：加入群组: <>(QQ-Group:2479687638)
+sealdice-core/dice.(*MsgContext).Notice.func1
+	sealdice-core/dice/im_session.go:2737
+2026-11-23T20:51:17.847+0800	INFO	main	dice/im_session.go:1685	发送入群致辞，群: <>(QQ-Group:2479687638)
+2026-11-23T20:51:18.201+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:2479687638): <Shadow 0-1> 已经就绪。可通过.help查看手册
+[图:data/images/sealdice.png]
+COC/DND玩家可以使用.set coc/dnd在两种模式中切换
+已搭载自动重连，如遇风控不回可稍作等待
+2026-11-23T20:51:21.018+0800	INFO	main	dice/im_session.go:1307	自动激活: 发现无记录群组Phillip Graves...(QQ-Group:1137510358)，因为已是群成员，所以自动激活，开启状态: true
+2026-11-23T20:51:21.018+0800	INFO	main	dice/im_session.go:204	群组扩展初始化: QQ-Group:1137510358, 扩展数 8 -> 8 (新激活 0)
+2026-11-23T20:51:21.018+0800	ERROR	main	dice/im_session.go:2737	未能发送来自QQ的通知：自动激活: 发现无记录群组Phillip Graves...(QQ-Group:1137510358)，因为已是群成员，所以自动激活，开启状态: true
+sealdice-core/dice.(*MsgContext).Notice.func1
+	sealdice-core/dice/im_session.go:2737
+2026-11-23T20:51:21.019+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1137510358)内<Vandring>(QQ:1621743346)的消息: 就像这样
+2026-11-23T20:51:22.636+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1137510358)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-23T20:51:25.416+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1137510358)内<Vandring>(QQ:1621743346)的消息: 你可以叫他
+2026-11-23T20:51:29.481+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1137510358)内<Vandring>(QQ:1621743346)的消息: Phillip
+2026-11-23T20:51:29.483+0800	INFO	main	dice/ext_reply.go:290	自定义回复[reply.yaml]: 条件满足
+2026-11-23T20:51:29.484+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1137510358): Workplace manners, soldier.
+2026-11-23T20:51:29.485+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1137510358): Let's keep it professional, Shadow.
+2026-11-23T20:51:29.485+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1137510358): Nobody calls me that.
+2026-11-23T20:51:43.077+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 1ms | 配置文件 0ms | 群组/玩家 0ms (群2/2, 玩家0/1) | 属性 0ms | EP 0ms (1个)
+2026-11-23T20:51:48.961+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1137510358)内<Vandring>(QQ:1621743346)的消息: 只会识别几个固定单词因为我还没写完
+2026-11-23T20:51:51.299+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1137510358)内<贪欲>(QQ:1499129531)的消息: 
+2026-11-23T20:52:09.601+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1137510358)内<贪欲>(QQ:1499129531)的消息: 这么厉害
+2026-11-23T20:52:19.381+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1137510358)内<Vandring>(QQ:1621743346)的消息: 其实是个跑团骰子
+2026-11-23T20:52:24.842+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1137510358)内<Vandring>(QQ:1621743346)的消息: 但是我不拿来跑团
+2026-11-23T20:52:25.524+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1137510358)内<贪欲>(QQ:1499129531)的消息: hhhh
+2026-11-23T20:52:27.682+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1137510358)内<贪欲>(QQ:1499129531)的消息: 先来语音吧
+2026-11-23T20:52:30.204+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1137510358)内<Vandring>(QQ:1621743346)的消息: 好
+2026-11-23T20:54:30.318+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1137510358)内<Vandring>(QQ:1621743346)的指令: .ra 我也不知道说什么50
+2026-11-23T20:54:30.325+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1137510358): <Vandring>的"我也不知道说什么50"检定结果为: D100=1/50 运气不错，大成功！
+2026-11-23T20:54:41.987+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1137510358)内<Vandring>(QQ:1621743346)的指令: .jrrp
+2026-11-23T20:54:41.990+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1137510358): <Vandring> 今日人品为36，今天不太行
+2026-11-23T20:54:43.078+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 1ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家1/2) | 属性 0ms | EP 0ms (1个)
+2026-11-23T20:56:38.263+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1137510358)内<贪欲>(QQ:1499129531)的指令: .jrrp
+2026-11-23T20:56:38.271+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1137510358): <贪欲> 今日人品为72，人品还行吧
+2026-11-23T20:56:43.077+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 0ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家1/2) | 属性 0ms | EP 0ms (1个)
+2026-11-23T20:59:50.337+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1137510358)内<Vandring>(QQ:1621743346)的消息: Graves
+2026-11-23T20:59:50.338+0800	INFO	main	dice/ext_reply.go:290	自定义回复[reply.yaml]: 条件满足
+2026-11-23T20:59:50.339+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1137510358): Yup.
+2026-11-23T20:59:50.339+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1137510358): Something on your mind, Shadow?
+2026-11-23T20:59:50.340+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1137510358): I'm listening.
+2026-11-23T21:00:13.076+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 0ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家0/2) | 属性 0ms | EP 0ms (1个)
+2026-11-23T22:45:00.702+0800	WARN	main	api/conn.go:417	relogin 43cf512c-a42d-4e28-86a7-bf7898469d56
+2026-11-23T22:45:12.512+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T22:48:22.164+0800	WARN	main	api/conn.go:417	relogin 43cf512c-a42d-4e28-86a7-bf7898469d56
+2026-11-23T22:48:55.442+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T22:49:23.633+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T22:49:24.634+0800	INFO	main	dice/platform_adapter_milky_helper.go:248	Milky 尝试连接
+2026-11-23T22:49:24.637+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T22:49:24.639+0800	ERROR	main	dice/platform_adapter_milky_helper.go:250	连接Milky失败
+sealdice-core/dice.ServeMilkyBuiltIn.func1
+	sealdice-core/dice/platform_adapter_milky_helper.go:250
+2026-11-23T22:49:24.655+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T22:49:40.017+0800	WARN	main	api/conn.go:417	relogin 43cf512c-a42d-4e28-86a7-bf7898469d56
+2026-11-23T22:49:46.308+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T22:50:06.322+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T22:50:07.324+0800	INFO	main	dice/platform_adapter_milky_helper.go:248	Milky 尝试连接
+2026-11-23T22:50:07.327+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T22:50:07.328+0800	ERROR	main	dice/platform_adapter_milky_helper.go:250	连接Milky失败
+sealdice-core/dice.ServeMilkyBuiltIn.func1
+	sealdice-core/dice/platform_adapter_milky_helper.go:250
+2026-11-23T22:50:07.342+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T22:51:09.944+0800	WARN	main	api/conn.go:417	relogin 43cf512c-a42d-4e28-86a7-bf7898469d56
+2026-11-23T23:00:55.025+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:00:56.027+0800	INFO	main	dice/platform_adapter_lagrange_helper.go:374	已自动清理内置客户端目录: data\default\extra\milky-43cf512c-a42d-4e28-86a7-bf7898469d56
+2026-11-23T23:00:56.029+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:01:28.921+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:02:07.031+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:04:46.877+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:04:47.878+0800	INFO	main	dice/platform_adapter_lagrange_helper.go:374	已自动清理内置客户端目录: data\default\extra\milky-1c73d6ec-1103-4fe8-8c7d-b8073b766460
+2026-11-23T23:04:47.879+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:05:00.048+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:05:06.970+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:08:25.570+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:08:26.572+0800	INFO	main	dice/platform_adapter_lagrange_helper.go:374	已自动清理内置客户端目录: data\default\extra\milky-adacd798-e051-4a26-a78f-9022c320c093
+2026-11-23T23:08:26.573+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:08:45.866+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:08:50.433+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:09:08.159+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:09:09.161+0800	INFO	main	dice/platform_adapter_milky_helper.go:248	Milky 尝试连接
+2026-11-23T23:09:09.165+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:17:05.127+0800	INFO	main	sealdice-core/main.go:53	程序即将退出，进行清理……
+2026-11-23T23:17:05.128+0800	INFO	main	dice/dice_attrs_manager.go:29	结束数据库保存程序...
+2026-11-23T23:17:05.128+0800	INFO	main	dice/dice_attrs_manager.go:190	正在执行最后一次数据保存...
+2026-11-23T23:17:05.135+0800	INFO	main	sealdice-core/main.go:53	程序即将退出，进行清理……
+2026-11-23T23:25:09.654+0800	INFO	main	sealdice-core/main.go:206	运行日志开始记录，海豹出现故障时可查看 data/main.log 与 data/panic.log 获取更多信息
+2026-11-23T23:25:09.654+0800	ERROR	main	sealdice-core/main.go:210	未读取到.env参数，若您未使用docker或第三方数据库，可安全忽略。
+main.main
+	sealdice-core/main.go:210
+runtime.main
+	runtime/proc.go:285
+2026-11-23T23:25:09.663+0800	INFO	main	sealdice-core/main.go:217	互斥锁采样率: 1/5
+2026-11-23T23:25:09.663+0800	INFO	main	sealdice-core/main.go:224	阻塞采样率: 1 every 5000ns
+2026-11-23T23:25:09.736+0800	INFO	main	sealdice-core/main.go:383	SealDice1.6.1+20260810当前工作路径: C:\Users\Administrator\Desktop\Shadow0-1
+2026-11-23T23:25:09.737+0800	INFO	main	sealdice-core/main.go:399	未检测到外置的UI资源文件，将使用内置资源启动UI
+2026-11-23T23:25:12.241+0800	INFO	main	dice/ext_reply.go:158	读取自定义回复配置:reply.yaml
+2026-11-23T23:25:12.256+0800	INFO	main	dice/config.go:2337	serve.yaml loaded
+2026-11-23T23:25:12.277+0800	INFO	main	random/owner.go:341	[随机源] 当前使用 PCG（默认） 模式：算法=PCG（置换同余发生器）；标准/口径=通过 TestU01 BigCrush、PractRand 等主流随机性统计测试套件；特点=基于置换同余发生器（Permuted Congruential Generator, PCG）的随机算法，由计算机科学家 Melissa O'Neill 于 2014 年提出。通过状态推进与输出置换设计，兼顾生成速度与分布质量，已通过 TestU01 BigCrush、PractRand 等主流随机性统计测试套件，在多维分布均匀性上优于传统 rand() 等老式发生器。初始种子由运行时多维信息（时间戳、内存对象地址、进程 ID、调用栈等）混合生成，以保证启动时的不可预测性。非密码学安全，但骰点所需的统计均匀性已得到充分保证，且具备极高的吞吐能力，是多数场景下的推荐选择。
+2026-11-23T23:25:12.283+0800	INFO	main	dice/config.go:2396	开始读取 advanced.yaml
+2026-11-23T23:25:12.283+0800	INFO	main	dice/dice.go:368	js扩展支持：开启
+2026-11-23T23:25:12.310+0800	INFO	main	dice/dice_jsvm.go:681	已加载JS环境
+2026-11-23T23:25:12.312+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:25:12.314+0800	INFO	main	dice/ext_deck.go:623	从此目录加载牌堆: data/decks
+2026-11-23T23:25:12.336+0800	INFO	main	dice/ext_deck.go:625	加载完成，现有牌堆 1 个
+2026-11-23T23:25:12.336+0800	INFO	main	dice/config.go:2297	正在自动升级自定义文案文件
+2026-11-23T23:25:12.370+0800	INFO	main	dice/im_session.go:204	群组扩展初始化: UI-Group:2101, 扩展数 8 -> 8 (新激活 0)
+2026-11-23T23:25:12.373+0800	INFO	main	sealdice-core/main.go:613	即将启动webui
+2026-11-23T23:25:12.417+0800	INFO	main	dice/dice_help.go:242	[帮助文档] 处理用户定义帮助文档组[文件夹]: 当前帮助文档加载进度: COC 50.00% (1/2)
+2026-11-23T23:25:12.424+0800	INFO	main	dice/dice_help.go:242	[帮助文档] 处理用户定义帮助文档组[文件夹]: 当前帮助文档加载进度: DND 100.00% (2/2)
+2026-11-23T23:25:12.517+0800	INFO	main	dice/dice_help.go:361	[帮助文档] 用户定义的帮助文档组已加载完成!
+2026-11-23T23:25:12.530+0800	INFO	main	dice/dice_help.go:362	[帮助文档] 正在处理指令相关（含插件）帮助文档组
+2026-11-23T23:25:12.900+0800	INFO	main	dice/dice_help.go:379	[帮助文档] 指令相关（含插件）帮助文档组已加载完成!
+2026-11-23T23:25:13.110+0800	INFO	main	dice/dice_help.go:382	帮助文档加载完毕，共耗费时间: 693.361ms 共计加载条目:9351
+
+2026-11-23T23:25:16.578+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:25:17.580+0800	INFO	main	dice/platform_adapter_milky_helper.go:248	Milky 尝试连接
+2026-11-23T23:25:17.587+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-23T23:25:42.555+0800	INFO	main	dice/config.go:2605	自动保存
+2026-11-23T23:26:03.331+0800	INFO	main	dice/platform_adapter_lagrange_helper.go:411	无法从云端获取SignInfo，即将读取本地缓存数据, 原因: context deadline exceeded (Client.Timeout or context cancellation while reading body)
+2026-11-23T23:28:05.635+0800	INFO	main	dice/im_session.go:204	群组扩展初始化: QQ-Group:1040821476, 扩展数 8 -> 8 (新激活 0)
+2026-11-23T23:28:05.639+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .help
+2026-11-23T23:28:05.652+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 海豹核心 1.6.1+20260810
+官网: sealdice.com
+海豹群: 524364253
+========
+.help 骰点/骰主/协议/娱乐/跑团/扩展/查询/其他
+========
+一只海豹罢了
+2026-11-23T23:28:06.829+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 海豹核心 1.5.1+20251010
+官网: sealdice.com
+海豹群: 524364253
+马丁内斯的警探，为你而来。
+2026-11-23T23:28:07.361+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 一些关键词和使用细节请见：
+https://docs.qq.com/doc/DTGdEZ2tJaHdyb0lm（维修人员施工现场，含豹骰通用手册）
+海豹警督的后勤和测试群：155741400
+2026-11-23T23:28:08.924+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 海豹核心 1.5.1-dev+20260704.0038079
+官网: sealdice.com
+海豹群: 524364253
+如需更多帮助，请联系Nienke Meijer本人获取Gemini权限。
+2026-11-23T23:28:12.359+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 4ms | 配置文件 0ms | 群组/玩家 3ms (群1/1, 玩家1/3) | 属性 0ms | EP 1ms (1个)
+2026-11-23T23:28:25.766+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: Graves
+2026-11-23T23:28:25.769+0800	INFO	main	dice/ext_reply.go:290	自定义回复[reply.yaml]: 条件满足
+2026-11-23T23:28:25.771+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Yup.
+2026-11-23T23:28:25.772+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Something on your mind, Shadow?
+2026-11-23T23:28:25.773+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): I'm listening.
+2026-11-23T23:28:35.004+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 显然
+2026-11-23T23:28:42.360+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 4ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家0/3) | 属性 0ms | EP 4ms (1个)
+2026-11-23T23:28:43.259+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 我这条回复有问题
+2026-11-23T23:29:45.920+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 但是不应该啊我选的是随机选择
+2026-11-23T23:29:47.505+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 神秘
+2026-11-23T23:29:59.723+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 叫别的似乎就没事
+2026-11-23T23:30:03.237+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: Phillip
+2026-11-23T23:30:03.240+0800	INFO	main	dice/ext_reply.go:290	自定义回复[reply.yaml]: 条件满足
+2026-11-23T23:30:03.243+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Workplace manners, soldier.
+2026-11-23T23:30:03.244+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Let's keep it professional, Shadow.
+2026-11-23T23:30:03.246+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Nobody calls me that.
+2026-11-23T23:30:08.638+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 好吧
+2026-11-23T23:30:12.356+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 0ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家0/3) | 属性 0ms | EP 0ms (1个)
+2026-11-23T23:30:12.973+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 现在有事了
+2026-11-23T23:30:14.704+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 刚刚没事
+2026-11-23T23:30:29.025+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 哦我懂了
+2026-11-23T23:31:36.020+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 现在应该是正常的
+2026-11-23T23:31:36.797+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 吧
+2026-11-23T23:31:41.547+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: Phillip
+2026-11-23T23:31:41.547+0800	INFO	main	dice/ext_reply.go:290	自定义回复[reply.yaml]: 条件满足
+2026-11-23T23:31:41.552+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Workplace manners, soldier.
+2026-11-23T23:31:42.357+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 0ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家0/3) | 属性 0ms | EP 0ms (1个)
+2026-11-23T23:39:13.812+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-23T23:40:02.884+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 然后我写不出来了
+2026-11-23T23:40:06.190+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-23T23:40:10.165+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 乐
+2026-11-23T23:41:50.843+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 怎么设置管理员来着
+2026-11-23T23:41:57.217+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 是只有群主能设置吗
+2026-11-23T23:44:32.098+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .rd2
+2026-11-23T23:44:32.108+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): <Vandring>掷出了 d2=1
+2026-11-23T23:44:33.300+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 检查Vandring的骰点结果： 
+d2=2
+2026-11-23T23:44:33.997+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: <Vandring>掷出了 d2=2
+2026-11-23T23:44:42.367+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 1ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/4) | 属性 0ms | EP 0ms (1个)
+2026-11-23T23:45:39.471+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 好像是
+2026-11-23T23:45:59.424+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: rd的自定义回复在哪 我草
+2026-11-23T23:46:02.009+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 找不到
+2026-11-23T23:48:05.406+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息:   那你帮我加一个
+2026-11-23T23:49:02.816+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 加了
+2026-11-23T23:49:07.835+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 谢谢你
+2026-11-23T23:49:14.722+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 我还是没找到rd是在哪改的
+2026-11-23T23:58:02.082+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: rd是改什么
+2026-11-24T00:01:55.651+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T00:02:00.204+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 否则的话普通的就是
+2026-11-24T00:02:03.722+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .rd50
+2026-11-24T00:02:03.730+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): <Vandring>掷出了 d50=4
+2026-11-24T00:02:04.975+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 检查Vandring的骰点结果： 
+d50=6
+2026-11-24T00:02:05.642+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: <Vandring>掷出了 d50=26
+2026-11-24T00:02:12.379+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 1ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/4) | 属性 0ms | EP 0ms (1个)
+2026-11-24T00:02:16.901+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 你看iana和格瑞夫斯的就是默认回复
+2026-11-24T00:02:25.203+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T00:02:31.657+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 说明我也不知道在哪里改
+2026-11-24T00:02:41.407+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 我也找不到
+2026-11-24T00:02:43.034+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T00:02:50.832+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .ra test 50
+2026-11-24T00:02:50.857+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): <Vandring>的"test50"检定结果为: D100=67/50 失败！
+2026-11-24T00:02:52.097+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 着手处理Vandring的test50检定：
+ D100=82/50 失败。我们不可能拯救整个世界，你明白的。
+2026-11-24T00:02:53.212+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: <Vandring>的"test50"检定结果为: D100=11/50 困难成功，loading new mags。
+2026-11-24T00:03:12.381+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T00:03:15.488+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 想不出来
+2026-11-24T00:15:18.870+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .r20
+2026-11-24T00:15:18.884+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 由于20，<Vandring>掷出了 d=71[D100]=71
+2026-11-24T00:15:20.184+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 检查由于20，Vandring的骰点结果： 
+d=50[D100]=50
+2026-11-24T00:15:20.780+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 由于20，<Vandring>掷出了 d=13[D100]=13
+2026-11-24T00:15:35.246+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .rd20
+2026-11-24T00:15:35.255+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): <Vandring>掷出了 d20=5
+2026-11-24T00:15:36.437+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 检查Vandring的骰点结果： 
+d20=2
+2026-11-24T00:15:36.548+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: <Vandring>掷出了 d20=10
+2026-11-24T00:15:42.388+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 1ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T00:15:42.594+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .r d20
+2026-11-24T00:15:42.604+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): <Vandring>掷出了 d20=8
+2026-11-24T00:15:43.824+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 检查Vandring的骰点结果： 
+d20=10
+2026-11-24T00:15:43.908+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: <Vandring>掷出了 d20=4
+2026-11-24T00:16:12.388+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 0ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家1/4) | 属性 0ms | EP 0ms (1个)
+2026-11-24T00:21:38.832+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .rd10
+2026-11-24T00:21:38.839+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Let's take a look: <Vandring>掷出了 d10=8, what's your plan?
+2026-11-24T00:21:39.979+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 检查Vandring的骰点结果： 
+d10=4
+2026-11-24T00:21:40.827+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: <Vandring>掷出了 d10=5
+2026-11-24T00:21:42.392+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 1ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T00:21:52.701+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 改了
+2026-11-24T00:21:57.903+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 实际上是.r里改的
+2026-11-24T00:23:32.171+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: commander
+2026-11-24T00:23:32.174+0800	INFO	main	dice/ext_reply.go:290	自定义回复[reply.yaml]: 条件满足
+2026-11-24T00:23:32.175+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Shadow 0-1 copy.
+2026-11-24T00:23:42.392+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 0ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家0/4) | 属性 0ms | EP 0ms (1个)
+2026-11-24T00:28:11.452+0800	INFO	main	dice/platform_adapter_lagrange_helper.go:411	无法从云端获取SignInfo，即将读取本地缓存数据, 原因: Get "https://d1.sealdice.com/sealsign/signinfo.json?v=1795451288": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-11-24T14:14:22.083+0800	WARN	main	api/conn.go:417	relogin 2becd8f3-c990-40b4-8876-3c84ca6170f6
+2026-11-24T14:14:28.484+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T14:14:41.268+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T14:14:42.272+0800	INFO	main	dice/platform_adapter_milky_helper.go:248	Milky 尝试连接
+2026-11-24T14:14:42.333+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T14:15:10.537+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .bot about
+2026-11-24T14:15:10.545+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): SealDice 1.6.1+20260810
+供职于4个群，其中4个处于开启状态。
+群内工作状态: 开启
+2026-11-24T14:15:11.519+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: SealDice 1.5.1+20251010
+最新版本: 1.6.1+20260810
+
+既是警督，也是海豹。当前负责674个群的掷骰任务。
+群内工作状态: 开启
+2026-11-24T14:15:12.402+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: SealDice 1.5.1-dev+20260704.0038079
+最新版本: 1.6.1+20260810
+
+供职于11个群，其中10个处于开启状态。
+群内工作状态: 开启
+2026-11-24T14:15:12.938+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 2ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T14:15:40.525+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息:   怎么会有四个群
+2026-11-24T14:15:42.813+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 想不出来
+2026-11-24T15:20:27.921+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T15:20:44.057+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息:   你这个有11个群的吗
+2026-11-24T15:25:47.588+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 有的
+2026-11-24T15:25:50.229+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T15:30:44.503+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T15:30:51.147+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 但是我这个没有4个群
+2026-11-24T15:31:15.389+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 那我就不知道了
+2026-11-24T16:23:10.853+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: phillip
+2026-11-24T16:23:30.779+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 哦牛批为什么我这个这么不稳定
+2026-11-24T16:24:31.939+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 等下 怎么是没触发
+2026-11-24T16:24:35.870+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T16:24:42.153+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 这不对吧
+2026-11-24T16:25:06.453+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 好吧我也不知道为啥没触发
+2026-11-24T16:25:48.322+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .bot about
+2026-11-24T16:25:48.327+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): SealDice 1.6.1+20260810
+供职于4个群，其中4个处于开启状态。
+群内工作状态: 开启
+2026-11-24T16:25:49.453+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: SealDice 1.5.1+20251010
+最新版本: 1.6.1+20260810
+
+既是警督，也是海豹。当前负责674个群的掷骰任务。
+群内工作状态: 开启
+2026-11-24T16:25:50.216+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: SealDice 1.5.1-dev+20260704.0038079
+最新版本: 1.6.1+20260810
+
+供职于11个群，其中10个处于开启状态。
+群内工作状态: 开启
+2026-11-24T16:26:06.735+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: Phillip
+2026-11-24T16:26:06.735+0800	INFO	main	dice/ext_reply.go:290	自定义回复[reply.yaml]: 条件满足
+2026-11-24T16:26:06.757+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Let's keep it professional, Shadow.
+2026-11-24T16:26:13.024+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T16:26:14.459+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 🤨
+2026-11-24T16:27:04.950+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: phillip
+2026-11-24T16:27:04.952+0800	INFO	main	dice/ext_reply.go:290	自定义回复[reply.yaml]: 条件满足
+2026-11-24T16:27:04.956+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Nobody calls me that.
+2026-11-24T16:27:13.023+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 0ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家0/4) | 属性 0ms | EP 0ms (1个)
+2026-11-24T16:27:54.522+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T16:28:09.241+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: iana
+2026-11-24T16:28:10.960+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 噢，你找我？还是小队里找我有什么事？
+2026-11-24T16:29:04.283+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: Nienke
+2026-11-24T16:29:05.880+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: （哈欠）噢，抱歉，我刚刚走神了。有什么事？
+2026-11-24T16:29:09.829+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的指令: 。jrrp
+2026-11-24T16:29:09.840+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): <花墙> 今日人品为70，人品还行吧
+2026-11-24T16:29:10.868+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 今天Mondschmerz可以在街上捡到7个酒瓶。等塑胶袋满了，我们得去趟弗利多杂货店。
+2026-11-24T16:29:11.022+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: <Mondschmerz> 今日人品为83，抬头看吧，一颗幸运星正在你的头顶闪耀。
+2026-11-24T16:29:13.030+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 5ms | 配置文件 0ms | 群组/玩家 4ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T16:29:21.170+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T16:29:28.696+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 金只让我捡七个瓶
+2026-11-24T16:29:50.497+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 警探为什么还要捡破烂
+2026-11-24T16:29:57.208+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: homo模拟器
+2026-11-24T16:29:59.921+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T16:30:12.454+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息:   我这个都还没写
+2026-11-24T16:30:14.907+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 写不出来
+2026-11-24T16:31:01.142+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .draw 酒
+2026-11-24T16:31:01.144+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 找不到这个牌组
+2026-11-24T16:31:02.471+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 没有找到这个组别。
+2026-11-24T16:31:03.362+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: <Vandring>抽出了：
+黄酒
+2026-11-24T16:31:13.027+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 1ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/4) | 属性 0ms | EP 0ms (1个)
+2026-11-24T16:31:13.598+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T16:31:15.919+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的指令: 。draw keys
+2026-11-24T16:31:15.923+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 牌组关键字列表:
+万象无常牌/击中部位/调查员/克苏鲁神话/狂野魔法浪涌/杂货法袍/魔豆之袋/煤气灯
+2026-11-24T16:31:17.086+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 牌组关键字列表:
+SealDice特色：来只海豹
+常用指令：单张塔罗牌/塔罗牌阵/凯尔特十字牌阵/塔罗牌/小十字牌阵/六芒星牌阵/塔罗牌占卜/圣三角牌阵/四要素牌阵
+冒险点子/调查员信息/调查员特点/狂躁症状/恐惧症状/阵营/意义非凡之地/重要之人/重要之人理由/调查员背景/即时症状/思想信念/煤气灯/个人描述/宝贵之物
+卢恩符文/新奇骰子/GRE单词/IELTS单词/TOEFL单词/考研单词
+2026-11-24T16:31:17.540+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 牌组关键字列表:
+正在遍历Gemini数据库……
+万象无常牌/万象无常/狂野魔法浪涌/浪涌/GRE单词/IELTS单词/念首诗/念首诗吧/今天的诗/你喜欢什么诗？/你喜欢什么诗/TOEFL单词/随机npc/随机秘密npc/今天菜单/点个饮品/点个甜点/点个菜品/狂野魔法浪涌/调查员/魔豆之袋/击中部位/煤气灯/克苏鲁神话/万象无常牌/杂货法袍/占星骰子/卢恩符文/古希腊神祗/建立注意/新的注意/兰波/艾略特/博尔赫斯/古米廖夫/叶赛宁/瓦雷里/海亚姆/叶芝/狄兰·托马斯/阿多尼斯/帕斯捷尔纳克/丘特切夫/纳博科夫/马拉美/爱伦·坡/茨维塔耶娃/波德莱尔/海涅/阿赫玛托娃/特拉克尔/曼德尔施塔姆/济慈/雪莱/歌德/随机诗句/里尔克/好味克家菜/宝石/武器卡特殊/武器卡/武器卡1920/武器卡现代/毛茸茸/煤气灯/煤气灯D/猫品种/日本传统颜色/中国传统颜色/色号/颜色图片/谜语人/钓鱼/场景/不可名状/结果/鱼/C/中式早餐/调制酒/西式早餐/咸味零食/甜味零食/茶/软饮料/冰淇淋/随机种类/日式/西式快餐/酒/日式小吃/印度式/中式小吃/瓶装饮料/咖啡/甜品/中式/方便食品/奶制品/西式正餐/火锅/东南亚式/水果/吃瓜/点心/零食池详情/鸽子菜式
+2026-11-24T16:31:43.026+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 1ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T16:31:54.487+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .draw 酒
+2026-11-24T16:31:54.492+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 找不到这个牌组
+2026-11-24T16:31:54.576+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的指令: 。draw 卢恩符文
+2026-11-24T16:31:54.585+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 找不到这个牌组
+2026-11-24T16:31:55.872+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 没有找到这个组别。
+2026-11-24T16:31:56.061+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: <Mondschmerz>抽出了：
+ 
+Wyrd
+英文字母无对应，象征命运与神的意志。
+代表不可预知的命运。它显示你的困难及处境将难以掌控，非人力所能改变。它也意味著剧烈的变化，使你没有办法掌握。
+2026-11-24T16:31:56.487+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: <Vandring>抽出了：
+长相思/白苏维浓白酒
+2026-11-24T16:31:56.586+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: <Mondschmerz>抽出了：
+拼搏之埃特 ᚺ ᚻ
+Hagalaz
+英文字母H，它的意思是“冰雹”，主要象征“限制”和“延迟”这是一个自然崩解的现象。
+这种崩解有好有坏，但是由于此时在你生命中所承受的力量不是个人因素，因此这个卢恩通常都带着负面意义。哈格拉兹通常都会在你正考虑冒险的时候出现。这是在告诉你，当先的未来命运，正掌握在另一个人手中。它是一个确切的指标，告诉你现在绝对不是开始新计划的好时机。有时候，生命中出现延迟或者限制也是必要的，你必须从中学习，试着满足，心甘情愿。此时与命运或者情势抗争，只会带来悲伤，现在应该退后一笔，学会妥协。
+2026-11-24T16:32:13.029+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家2/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T16:32:30.061+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T16:32:33.102+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 什么意思
+2026-11-24T16:32:34.590+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot off
+2026-11-24T16:32:34.603+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): <Shadow 0-1> 停止服务
+2026-11-24T16:32:43.030+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 4ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/4) | 属性 3ms | EP 0ms (1个)
+2026-11-24T16:32:49.213+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot on
+2026-11-24T16:32:49.221+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): SealDice 已启用 1.6.1+20260810
+2026-11-24T16:32:49.681+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 叫我继续给闵浩杨拉磨吗
+2026-11-24T16:33:04.581+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 妈的这些都得写
+2026-11-24T16:33:13.027+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 0ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家1/4) | 属性 0ms | EP 0ms (1个)
+2026-11-24T16:33:15.271+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 加油
+2026-11-24T16:33:25.386+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 我都不确定我现在还有哪些要查漏补缺的
+2026-11-24T16:33:52.267+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 噢卧槽而且我彩虹小队reaction写完了吗
+2026-11-24T16:33:57.387+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 忘了让我看一眼
+2026-11-24T16:34:03.015+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 快写快写
+2026-11-24T16:34:10.008+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 话说你登上去是不是会把我干下去
+2026-11-24T16:34:16.474+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 昨天会
+2026-11-24T16:34:26.154+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 会的吧
+2026-11-24T16:34:38.445+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 但我开本地的我不上虚拟机
+2026-11-24T16:35:01.850+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 这样子
+2026-11-24T16:35:47.777+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T16:35:50.651+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 什么臭教程
+2026-11-24T16:35:57.451+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 噢我到蛇叔就没写了
+2026-11-24T16:36:26.033+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T16:36:27.533+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 我不行了
+2026-11-24T16:36:32.281+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 笑死了
+2026-11-24T16:54:24.562+0800	INFO	main	dice/platform_adapter_lagrange_helper.go:411	无法从云端获取SignInfo，即将读取本地缓存数据, 原因: Get "https://d1.sealdice.com/sealsign/signinfo.json?v=1795510461": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-11-24T18:20:38.490+0800	INFO	main	sealdice-core/main.go:53	程序即将退出，进行清理……
+2026-11-24T18:20:38.492+0800	INFO	main	dice/dice_attrs_manager.go:29	结束数据库保存程序...
+2026-11-24T18:20:38.492+0800	INFO	main	dice/dice_attrs_manager.go:190	正在执行最后一次数据保存...
+2026-11-24T18:20:38.511+0800	INFO	main	sealdice-core/main.go:53	程序即将退出，进行清理……
+2026-11-24T18:43:50.042+0800	INFO	main	sealdice-core/main.go:206	运行日志开始记录，海豹出现故障时可查看 data/main.log 与 data/panic.log 获取更多信息
+2026-11-24T18:43:50.045+0800	ERROR	main	sealdice-core/main.go:210	未读取到.env参数，若您未使用docker或第三方数据库，可安全忽略。
+main.main
+	sealdice-core/main.go:210
+runtime.main
+	runtime/proc.go:285
+2026-11-24T18:43:50.046+0800	INFO	main	sealdice-core/main.go:217	互斥锁采样率: 1/5
+2026-11-24T18:43:50.046+0800	INFO	main	sealdice-core/main.go:224	阻塞采样率: 1 every 5000ns
+2026-11-24T18:43:50.310+0800	INFO	main	sealdice-core/main.go:383	SealDice1.6.1+20260810当前工作路径: C:\Users\Administrator\Documents\Shadow0-1
+2026-11-24T18:43:50.314+0800	INFO	main	sealdice-core/main.go:399	未检测到外置的UI资源文件，将使用内置资源启动UI
+2026-11-24T18:43:55.387+0800	INFO	main	dice/ext_reply.go:158	读取自定义回复配置:reply.yaml
+2026-11-24T18:43:55.433+0800	INFO	main	dice/config.go:2337	serve.yaml loaded
+2026-11-24T18:43:55.506+0800	INFO	main	random/owner.go:341	[随机源] 当前使用 PCG（默认） 模式：算法=PCG（置换同余发生器）；标准/口径=通过 TestU01 BigCrush、PractRand 等主流随机性统计测试套件；特点=基于置换同余发生器（Permuted Congruential Generator, PCG）的随机算法，由计算机科学家 Melissa O'Neill 于 2014 年提出。通过状态推进与输出置换设计，兼顾生成速度与分布质量，已通过 TestU01 BigCrush、PractRand 等主流随机性统计测试套件，在多维分布均匀性上优于传统 rand() 等老式发生器。初始种子由运行时多维信息（时间戳、内存对象地址、进程 ID、调用栈等）混合生成，以保证启动时的不可预测性。非密码学安全，但骰点所需的统计均匀性已得到充分保证，且具备极高的吞吐能力，是多数场景下的推荐选择。
+2026-11-24T18:43:55.536+0800	INFO	main	dice/config.go:2396	开始读取 advanced.yaml
+2026-11-24T18:43:55.543+0800	INFO	main	dice/dice.go:368	js扩展支持：开启
+2026-11-24T18:43:55.617+0800	INFO	main	dice/dice_jsvm.go:681	已加载JS环境
+2026-11-24T18:43:55.632+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T18:43:55.684+0800	INFO	main	dice/ext_deck.go:623	从此目录加载牌堆: data/decks
+2026-11-24T18:43:55.708+0800	INFO	main	dice/ext_deck.go:625	加载完成，现有牌堆 1 个
+2026-11-24T18:43:55.710+0800	INFO	main	dice/config.go:2297	正在自动升级自定义文案文件
+2026-11-24T18:43:55.830+0800	INFO	main	dice/im_session.go:204	群组扩展初始化: UI-Group:2101, 扩展数 8 -> 8 (新激活 0)
+2026-11-24T18:43:55.839+0800	INFO	main	sealdice-core/main.go:613	即将启动webui
+2026-11-24T18:43:56.398+0800	INFO	main	dice/dice_help.go:242	[帮助文档] 处理用户定义帮助文档组[文件夹]: 当前帮助文档加载进度: COC 50.00% (1/2)
+2026-11-24T18:43:56.830+0800	INFO	main	dice/dice_help.go:242	[帮助文档] 处理用户定义帮助文档组[文件夹]: 当前帮助文档加载进度: DND 100.00% (2/2)
+2026-11-24T18:43:57.689+0800	INFO	main	dice/dice_help.go:361	[帮助文档] 用户定义的帮助文档组已加载完成!
+2026-11-24T18:43:57.754+0800	INFO	main	dice/dice_help.go:362	[帮助文档] 正在处理指令相关（含插件）帮助文档组
+2026-11-24T18:43:58.491+0800	INFO	main	dice/dice_help.go:379	[帮助文档] 指令相关（含插件）帮助文档组已加载完成!
+2026-11-24T18:44:00.067+0800	INFO	main	dice/dice_help.go:382	帮助文档加载完毕，共耗费时间: 3.668776s 共计加载条目:9351
+
+2026-11-24T18:44:10.867+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T18:44:26.576+0800	INFO	main	dice/config.go:2605	自动保存
+2026-11-24T18:44:52.932+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T18:44:53.991+0800	INFO	main	dice/platform_adapter_milky_helper.go:248	Milky 尝试连接
+2026-11-24T18:44:54.040+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T18:45:19.051+0800	INFO	main	dice/im_session.go:204	群组扩展初始化: QQ-Group:1040821476, 扩展数 8 -> 8 (新激活 0)
+2026-11-24T18:45:19.054+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: philiip
+2026-11-24T18:45:22.068+0800	INFO	main	dice/im_session.go:2341	收到群(QQ-Group:1040821476)内<>(QQ:1621743346)的撤回消息事件: rawId=18017
+2026-11-24T18:45:28.325+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: phillip
+2026-11-24T18:45:28.327+0800	INFO	main	dice/ext_reply.go:290	自定义回复[reply.yaml]: 条件满足
+2026-11-24T18:45:28.331+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Let's keep it professional, Shadow.
+2026-11-24T18:45:55.765+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 5ms | 配置文件 0ms | 群组/玩家 3ms (群1/1, 玩家0/1) | 属性 0ms | EP 1ms (1个)
+2026-11-24T19:18:23.825+0800	INFO	main	dice/ext_deck.go:623	从此目录加载牌堆: data/decks
+2026-11-24T19:18:24.120+0800	INFO	main	dice/ext_deck.go:625	加载完成，现有牌堆 5 个
+2026-11-24T19:18:25.891+0800	INFO	main	dice/config.go:2605	自动保存
+2026-11-24T19:18:44.118+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: phillip
+2026-11-24T19:18:44.130+0800	INFO	main	dice/ext_reply.go:290	自定义回复[reply.yaml]: 条件满足
+2026-11-24T19:18:44.145+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Workplace manners, soldier.
+2026-11-24T19:18:51.153+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .draw keys
+2026-11-24T19:18:51.166+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 牌组关键字列表:
+IELTS单词/杂货法袍/击中部位/煤气灯/狂野魔法浪涌/调查员/克苏鲁神话/万象无常牌/魔豆之袋/卢恩符文/小十字牌阵/塔罗牌占卜/单张塔罗牌/六芒星牌阵/凯尔特十字牌阵/塔罗牌阵/圣三角牌阵/四要素牌阵/考研单词
+2026-11-24T19:18:52.401+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 牌组关键字列表:
+SealDice特色：来只海豹
+常用指令：单张塔罗牌/塔罗牌阵/凯尔特十字牌阵/塔罗牌/小十字牌阵/六芒星牌阵/塔罗牌占卜/圣三角牌阵/四要素牌阵
+冒险点子/调查员信息/调查员特点/狂躁症状/恐惧症状/阵营/意义非凡之地/重要之人/重要之人理由/调查员背景/即时症状/思想信念/煤气灯/个人描述/宝贵之物
+卢恩符文/新奇骰子/GRE单词/IELTS单词/TOEFL单词/考研单词
+2026-11-24T19:18:53.431+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 牌组关键字列表:
+正在遍历Gemini数据库……
+万象无常牌/万象无常/狂野魔法浪涌/浪涌/GRE单词/IELTS单词/今天的诗/你喜欢什么诗？/你喜欢什么诗/念首诗/念首诗吧/TOEFL单词/随机npc/随机秘密npc/点个甜点/点个菜品/今天菜单/点个饮品/魔豆之袋/击中部位/煤气灯/克苏鲁神话/万象无常牌/杂货法袍/狂野魔法浪涌/调查员/占星骰子/卢恩符文/古希腊神祗/建立注意/新的注意/茨维塔耶娃/波德莱尔/海涅/阿赫玛托娃/特拉克尔/曼德尔施塔姆/济慈/雪莱/歌德/随机诗句/里尔克/兰波/艾略特/博尔赫斯/古米廖夫/叶赛宁/瓦雷里/海亚姆/叶芝/狄兰·托马斯/阿多尼斯/帕斯捷尔纳克/丘特切夫/纳博科夫/马拉美/爱伦·坡/好味克家菜/宝石/武器卡1920/武器卡现代/武器卡特殊/武器卡/毛茸茸/煤气灯/煤气灯D/猫品种/中国传统颜色/色号/颜色图片/日本传统颜色/谜语人/鱼/C/钓鱼/场景/不可名状/结果/甜味零食/茶/软饮料/冰淇淋/随机种类/日式/西式快餐/酒/日式小吃/印度式/中式小吃/瓶装饮料/咖啡/甜品/中式/方便食品/奶制品/西式正餐/火锅/东南亚式/水果/中式早餐/调制酒/西式早餐/咸味零食/吃瓜/点心/零食池详情/鸽子菜式
+2026-11-24T19:18:55.900+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 42ms | 配置文件 0ms | 群组/玩家 40ms (群1/1, 玩家1/3) | 属性 0ms | EP 2ms (1个)
+2026-11-24T19:19:05.024+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .draw 单张塔罗牌
+2026-11-24T19:19:05.034+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 【6】恋人（The Lovers，VI)正位:
+撮合，爱情，流行，兴趣，充满希望的未来，魅力，增加朋友。
+2026-11-24T19:19:06.274+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 【16】塔（The Tower，XVI)正位:
+破产、逆境、被开除、急病、致命的打击、巨大的变动、受牵连、信念崩溃、玩火自焚、纷扰不断、突然分离，破灭的爱。
+2026-11-24T19:19:07.374+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 牌组未录入Gemini Replicator数据库。
+2026-11-24T19:19:25.867+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 9ms | 配置文件 0ms | 群组/玩家 8ms (群1/1, 玩家1/3) | 属性 0ms | EP 1ms (1个)
+2026-11-24T19:19:48.952+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 你的塔罗牌组能不能发一下群里
+2026-11-24T19:19:50.937+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T19:20:33.774+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 其实是我从本地版警督身上拿出来的
+2026-11-24T19:20:36.978+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T19:20:56.313+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 因为想起很久以前警督的维护人员发布过警督的去中心化版本
+2026-11-24T19:21:11.742+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 刚刚本地打开了一下找到了这个塔罗牌的json
+2026-11-24T19:23:26.590+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 五感发达[普通-成功]：汽车调配厂和松针的气味。留在了你的指尖上。
+2026-11-24T19:23:39.331+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 草
+2026-11-24T19:23:39.862+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 五感发达[普通-成功]：汽车调配厂和松针的气味。留在了你的指尖上。
+2026-11-24T19:23:48.576+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 双子分身复制器闪了一下，消失了
+2026-11-24T19:23:59.236+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T19:24:07.256+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: ？
+2026-11-24T19:24:10.502+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T19:25:41.312+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .draw 点心
+2026-11-24T19:25:41.319+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 找不到这个牌组
+2026-11-24T19:25:42.627+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 没有找到这个组别。
+2026-11-24T19:25:43.256+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 【公共厕所】
+快去叫老八！
+2026-11-24T19:25:49.980+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 这个点心吗
+2026-11-24T19:25:52.499+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T19:25:55.869+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 6ms | 配置文件 0ms | 群组/玩家 2ms (群1/1, 玩家1/4) | 属性 0ms | EP 3ms (1个)
+2026-11-24T19:25:57.070+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: ？
+2026-11-24T19:26:00.967+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的指令: .draw 点心
+2026-11-24T19:26:00.971+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 找不到这个牌组
+2026-11-24T19:26:02.331+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 没有找到这个组别。
+2026-11-24T19:26:03.139+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 【老八秘制**】
+奥力给干了！
+2026-11-24T19:26:07.832+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T19:26:14.450+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 这到底是什么牌组啊
+2026-11-24T19:26:19.658+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: homo写的骰子就是不太一样啊…！
+2026-11-24T19:26:25.867+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T19:26:27.144+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的指令: .draw 点心
+2026-11-24T19:26:27.147+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 找不到这个牌组
+2026-11-24T19:26:28.060+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 没有找到这个组别。
+2026-11-24T19:26:29.236+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 【阿帕茶】
+把牙变成水母就行了…大概…
+2026-11-24T19:26:32.753+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T19:26:41.124+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的指令: .draw 点心
+2026-11-24T19:26:41.127+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 找不到这个牌组
+2026-11-24T19:26:42.193+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 没有找到这个组别。
+2026-11-24T19:26:42.967+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 【鸡汤】
+哈哈～啊哈哈哈～寄汤来咯…
+2026-11-24T19:26:47.012+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T19:26:47.603+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 这牌组对吗
+2026-11-24T19:26:49.794+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T19:26:55.877+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 12ms | 配置文件 0ms | 群组/玩家 10ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T19:26:59.522+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 我觉得不是很符合你的角色调性
+2026-11-24T19:27:40.602+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .draw 点心
+2026-11-24T19:27:40.606+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 找不到这个牌组
+2026-11-24T19:27:41.797+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 没有找到这个组别。
+2026-11-24T19:27:42.113+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 【美味蟹堡】
+这里面充满了爱～
+2026-11-24T19:27:54.185+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .draw 点心
+2026-11-24T19:27:54.189+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 找不到这个牌组
+2026-11-24T19:27:55.335+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 没有找到这个组别。
+2026-11-24T19:27:55.699+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 【蒙德往事】
+暴击率大幅提高了！
+2026-11-24T19:27:55.872+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 6ms | 配置文件 0ms | 群组/玩家 3ms (群1/1, 玩家1/4) | 属性 0ms | EP 3ms (1个)
+2026-11-24T19:28:04.245+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息:   这是什么
+2026-11-24T19:34:13.162+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .draw desc 答案之书
+2026-11-24T19:34:13.165+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 此关键字未找到牌堆
+2026-11-24T19:34:14.453+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 此关键字未找到牌堆
+2026-11-24T19:34:14.616+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 此关键字未找到牌堆
+2026-11-24T19:34:25.903+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 2ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T19:56:52.779+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=group_not_loaded group_id=QQ-Group:2477404554 user_id=QQ:3814276063
+2026-11-24T19:56:55.114+0800	INFO	main	dice/im_session.go:1693	加入群组: <>(QQ-Group:2477404554)
+2026-11-24T19:56:55.116+0800	INFO	main	dice/im_session.go:204	群组扩展初始化: QQ-Group:2477404554, 扩展数 8 -> 8 (新激活 0)
+2026-11-24T19:56:55.118+0800	ERROR	main	dice/im_session.go:2737	未能发送来自QQ的通知：加入群组: <>(QQ-Group:2477404554)
+sealdice-core/dice.(*MsgContext).Notice.func1
+	sealdice-core/dice/im_session.go:2737
+2026-11-24T19:56:55.948+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家0/0) | 属性 0ms | EP 2ms (1个)
+2026-11-24T19:56:57.114+0800	INFO	main	dice/im_session.go:1685	发送入群致辞，群: <>(QQ-Group:2477404554)
+2026-11-24T19:56:57.233+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:2477404554): <Shadow 0-1> 已经就绪。可通过.help查看手册
+[图:data/images/sealdice.png]
+COC/DND玩家可以使用.set coc/dnd在两种模式中切换
+已搭载自动重连，如遇风控不回可稍作等待
+2026-11-24T19:56:58.886+0800	INFO	main	dice/im_session.go:1307	自动激活: 发现无记录群组Phillip Graves...(QQ-Group:1135227274)，因为已是群成员，所以自动激活，开启状态: true
+2026-11-24T19:56:58.886+0800	INFO	main	dice/im_session.go:204	群组扩展初始化: QQ-Group:1135227274, 扩展数 8 -> 8 (新激活 0)
+2026-11-24T19:56:58.886+0800	ERROR	main	dice/im_session.go:2737	未能发送来自QQ的通知：自动激活: 发现无记录群组Phillip Graves...(QQ-Group:1135227274)，因为已是群成员，所以自动激活，开启状态: true
+sealdice-core/dice.(*MsgContext).Notice.func1
+	sealdice-core/dice/im_session.go:2737
+2026-11-24T19:56:58.889+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: Graves
+2026-11-24T19:56:58.890+0800	INFO	main	dice/ext_reply.go:290	自定义回复[reply.yaml]: 条件满足
+2026-11-24T19:56:58.891+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): I'm listening.
+2026-11-24T19:57:08.606+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 哦哦！！！！
+2026-11-24T19:57:25.960+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 13ms | 配置文件 0ms | 群组/玩家 2ms (群2/2, 玩家0/2) | 属性 8ms | EP 2ms (1个)
+2026-11-24T19:57:29.069+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 但是还没写完
+2026-11-24T19:57:47.085+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 他会对一些固定的词语作出回应
+2026-11-24T19:57:51.936+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 你可以叫他
+2026-11-24T19:57:55.688+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: Commander
+2026-11-24T19:57:55.690+0800	INFO	main	dice/ext_reply.go:290	自定义回复[reply.yaml]: 条件满足
+2026-11-24T19:57:55.693+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): Shadow 0-1 copy.
+2026-11-24T19:57:55.951+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家0/2) | 属性 0ms | EP 2ms (1个)
+2026-11-24T19:58:00.341+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我草
+2026-11-24T19:58:12.694+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 或者你可以让他给你抽个随机数字
+2026-11-24T19:58:16.922+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 老板待命吗爽爽
+2026-11-24T19:58:20.102+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 比如10以内的
+2026-11-24T19:58:22.135+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的指令: .rd10
+2026-11-24T19:58:22.152+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): Let's take a look: <Vandring>掷出了 d10=4, what's your plan?
+2026-11-24T19:58:25.955+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 5ms | 配置文件 0ms | 群组/玩家 3ms (群1/1, 玩家1/2) | 属性 0ms | EP 1ms (1个)
+2026-11-24T19:58:30.159+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 他抽出了4
+2026-11-24T19:58:39.221+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 或者你可以让他抽个塔罗牌
+2026-11-24T19:58:46.658+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的指令: .draw 单张塔罗牌
+2026-11-24T19:58:46.664+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): 【10】命运之轮（The Wheel of Fortune，X)逆位:
+边疆的不行，挫折，计划泡汤，障碍，无法修正方向，往坏处发展，恶性循环，中断。
+2026-11-24T19:58:48.495+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 那老板可以当跑团dm了（不懂瞎说）
+2026-11-24T19:58:55.953+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/2) | 属性 0ms | EP 1ms (1个)
+2026-11-24T19:58:58.255+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 确实就是个跑团骰子草
+2026-11-24T19:59:01.331+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 虽然我不跑团
+2026-11-24T19:59:08.391+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:   哦哦！副业干占卜吧
+2026-11-24T19:59:18.247+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我试试
+2026-11-24T19:59:19.905+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的指令: .draw 单张塔罗牌
+2026-11-24T19:59:19.911+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): 【4】皇帝（The Emperor，IV)逆位:
+幼稚，无力，独裁，撒娇任性，平凡，没有自信，行动力不足，意志薄弱，被支配。
+2026-11-24T19:59:25.932+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 哦哦哦哦哦！
+2026-11-24T19:59:25.963+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 11ms | 配置文件 0ms | 群组/玩家 8ms (群1/1, 玩家1/2) | 属性 0ms | EP 2ms (1个)
+2026-11-24T19:59:38.025+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 😦
+2026-11-24T19:59:52.876+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 突然意识到这岂不是老板本人也可以搞梦占
+2026-11-24T19:59:56.815+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 吓晕了（？
+2026-11-24T20:00:01.126+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 😳😳😳
+2026-11-24T20:00:03.834+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我草
+2026-11-24T20:00:16.769+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我看有戏……
+2026-11-24T20:01:34.643+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 总之在缓慢建设中x
+2026-11-24T20:01:41.086+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 还有好多没写
+2026-11-24T20:01:49.979+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 加油加油
+2026-11-24T20:02:02.716+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 还能设置有人加群就说欢迎语
+2026-11-24T20:02:04.708+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 感觉像在把老板慢慢拉过来
+2026-11-24T20:02:09.393+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 就好像QQ那个机器人一样x
+2026-11-24T20:02:20.708+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:   老板亲自迎新吗
+2026-11-24T20:02:28.243+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 那好正式了
+2026-11-24T20:02:29.195+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 对 可以整
+2026-11-24T20:02:58.589+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 快进到老大开个shadow
+2026-11-24T20:03:35.144+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的指令: .welcome set Always nice to see a new face joining us, soldier.
+2026-11-24T20:03:35.147+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): 当前欢迎语设定为:
+Always nice to see a new face joining us, soldier.
+入群欢迎语已自动打开(注意，会在bot off时起效)
+2026-11-24T20:03:52.291+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=welcome_disabled group_id=QQ-Group:2477404554 user_id=QQ:2170525750
+2026-11-24T20:03:55.964+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 5ms | 配置文件 0ms | 群组/玩家 3ms (群1/1, 玩家1/2) | 属性 0ms | EP 1ms (1个)
+2026-11-24T20:04:17.639+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 真有打开吗（思
+2026-11-24T20:05:08.059+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 老板摸鱼去了说是
+2026-11-24T20:05:09.283+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的指令: .welcome show
+2026-11-24T20:05:09.287+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): 当前欢迎语:
+Always nice to see a new face joining us, soldier.
+状态: 开启
+2026-11-24T20:05:17.297+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 再试试
+2026-11-24T20:05:24.260+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=welcome_disabled group_id=QQ-Group:2477404554 user_id=QQ:2170525750
+2026-11-24T20:05:25.967+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/2) | 属性 0ms | EP 1ms (1个)
+2026-11-24T20:05:36.549+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 好吧他不给我面子x
+2026-11-24T20:05:43.818+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 老板醒醒啊！
+2026-11-24T20:05:48.539+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 待会我看看怎么个事
+2026-11-24T20:05:57.045+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 会是因为邀请入群吗🤔
+2026-11-24T20:06:09.579+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: emmmmmmmmmmmmmm
+2026-11-24T20:06:13.738+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 不知道？
+2026-11-24T20:06:23.546+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我去搜一下试试
+2026-11-24T20:07:22.453+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 搜不了🤔
+2026-11-24T20:07:25.701+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=welcome_disabled group_id=QQ-Group:2477404554 user_id=QQ:2641736588
+2026-11-24T20:07:35.534+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 没戏可恶……
+2026-11-24T20:07:39.826+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 啊啊老板咋这样
+2026-11-24T20:07:41.375+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我看看
+2026-11-24T20:07:52.107+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 关掉试试呢（？）
+2026-11-24T20:08:02.095+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  说是off
+2026-11-24T20:08:39.921+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的指令: .welcome on
+2026-11-24T20:08:39.923+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): 入群欢迎语已打开
+2026-11-24T20:08:45.682+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的指令: .welcome off
+2026-11-24T20:08:45.685+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): 入群欢迎语已关闭
+2026-11-24T20:08:50.415+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的指令: .welcome on
+2026-11-24T20:08:50.418+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): 入群欢迎语已打开
+2026-11-24T20:08:55.976+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/2) | 属性 0ms | EP 1ms (1个)
+2026-11-24T20:08:56.301+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我在干嘛笑死我了
+2026-11-24T20:09:00.480+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=welcome_disabled group_id=QQ-Group:2477404554 user_id=QQ:2641736588
+2026-11-24T20:09:03.168+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=welcome_disabled group_id=QQ-Group:2477404554 user_id=QQ:2170525750
+2026-11-24T20:09:10.100+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我不行了
+2026-11-24T20:09:10.344+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 可恶老板咋不给面子
+2026-11-24T20:09:36.699+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome show
+2026-11-24T20:09:36.701+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 当前欢迎语:
+
+状态: 关闭
+2026-11-24T20:09:37.914+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 当前欢迎语:
+
+状态: 关闭
+2026-11-24T20:09:39.552+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 当前欢迎语:
+
+状态: 关闭
+2026-11-24T20:09:46.373+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome on
+2026-11-24T20:09:46.377+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 入群欢迎语已打开
+2026-11-24T20:09:47.625+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 入群欢迎语已打开
+2026-11-24T20:09:48.072+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 入群欢迎语已打开
+2026-11-24T20:09:53.080+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome show
+2026-11-24T20:09:53.082+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 当前欢迎语:
+
+状态: 开启
+2026-11-24T20:09:54.312+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 当前欢迎语:
+
+状态: 开启
+2026-11-24T20:09:55.246+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 当前欢迎语:
+
+状态: 开启
+2026-11-24T20:09:55.977+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T20:10:02.660+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:   是不是得关掉（？）反了？
+2026-11-24T20:10:14.754+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 那很反直觉了…
+2026-11-24T20:10:19.869+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 说是off起效🤔
+2026-11-24T20:10:28.193+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的指令: .welcome off
+2026-11-24T20:10:28.198+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): 你不是管理员或master
+2026-11-24T20:10:37.246+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: ono
+2026-11-24T20:10:45.126+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-24T20:10:55.979+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/2) | 属性 0ms | EP 1ms (1个)
+2026-11-24T20:11:02.288+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: bot off的时候会起效是指把这个bot关掉也有可能冒欢迎语出来
+2026-11-24T20:11:03.591+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: x
+2026-11-24T20:11:10.646+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 什……
+2026-11-24T20:11:20.904+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 那真的很反直觉了
+2026-11-24T20:11:27.107+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 不过其实是想问你要不要幽灵bot
+2026-11-24T20:11:35.699+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 你写我可以帮你运行x
+2026-11-24T20:11:47.303+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 😱😱😱😱😱😱😱
+2026-11-24T20:11:57.161+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 最感激🥺🥺🥺🤲❤️❤️❤️
+2026-11-24T20:12:03.571+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 等我期末结束试试orz
+2026-11-24T20:12:13.542+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 好好！
+2026-11-24T20:12:29.638+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我到时候整理一下可以写啥之类的
+2026-11-24T20:12:38.514+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 好！
+2026-11-24T20:14:04.310+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot off
+2026-11-24T20:14:04.313+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346):  .bot off
+2026-11-24T20:14:05.784+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: <双子分身复制器>中弹，退出AR。
+2026-11-24T20:14:12.760+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot off
+2026-11-24T20:14:12.763+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346):  .bot off
+2026-11-24T20:14:13.683+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 我不在的时候，尽量不要破坏东西。明天见。
+2026-11-24T20:14:18.095+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome set Always nice to see a new face joining us, soldier.
+2026-11-24T20:14:18.098+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 当前欢迎语设定为:
+Always nice to see a new face joining us, soldier.
+入群欢迎语已自动打开(注意，会在bot off时起效)
+2026-11-24T20:14:25.985+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 4ms | 配置文件 0ms | 群组/玩家 2ms (群1/1, 玩家1/4) | 属性 0ms | EP 2ms (1个)
+2026-11-24T20:14:41.565+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=welcome_disabled group_id=QQ-Group:4262046948 user_id=QQ:2170525750
+2026-11-24T20:14:59.545+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 说词啊草
+2026-11-24T20:15:03.526+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 为啥不说词
+2026-11-24T20:15:13.464+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 以前好像还会说词
+2026-11-24T20:15:23.174+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T20:15:48.454+0800	INFO	main	dice/platform_adapter_lagrange_helper.go:411	无法从云端获取SignInfo，即将读取本地缓存数据, 原因: Get "https://d1.sealdice.com/sealsign/signinfo.json?v=1795522545": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-11-24T20:15:58.046+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 搜了一会没整明白（草
+2026-11-24T20:16:19.807+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 🤔🤔🤔
+2026-11-24T20:16:23.811+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 要是能整明白就可以让中尉在每个人加足球猫群的时候说句话了
+2026-11-24T20:16:26.516+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: x
+2026-11-24T20:16:33.431+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 哦哦哦哦哦哦！
+2026-11-24T20:16:35.071+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我草
+2026-11-24T20:16:47.245+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 超快速投入使用吗……
+2026-11-24T20:17:00.545+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 感觉很适合…！
+2026-11-24T20:17:09.049+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-24T20:17:19.246+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 最合适最感激！
+2026-11-24T20:17:45.626+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot off
+2026-11-24T20:17:45.638+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): <Shadow 0-1> 停止服务
+2026-11-24T20:17:55.998+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 7ms | 配置文件 0ms | 群组/玩家 5ms (群1/1, 玩家1/4) | 属性 0ms | EP 2ms (1个)
+2026-11-24T20:18:00.036+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot on
+2026-11-24T20:18:00.038+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346):  .bot on
+2026-11-24T20:18:02.823+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 双子分身复制器已启动。友情提示，我的全息投影可不挡子弹。
+2026-11-24T20:18:38.230+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome set All systems are complementary, if you know how to connect them. 
+2026-11-24T20:18:38.234+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346): .welcome set All systems are complementary, if you know how to connect them. 
+2026-11-24T20:18:39.510+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 当前欢迎语设定为:
+All systems are complementary, if you know how to connect them.
+入群欢迎语已自动打开(注意，会在bot off时起效)
+2026-11-24T20:18:47.896+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome show
+2026-11-24T20:18:47.897+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346): .welcome show
+2026-11-24T20:18:49.097+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 当前欢迎语:
+All systems are complementary, if you know how to connect them.
+状态: 开启
+2026-11-24T20:19:00.085+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=welcome_disabled group_id=QQ-Group:4262046948 user_id=QQ:2170525750
+2026-11-24T20:19:08.561+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T20:21:54.798+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 话说现在还有群和讨论组的区别吗
+2026-11-24T20:21:56.568+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T20:22:06.056+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 但是应该也不能是因为这个吧
+2026-11-24T20:23:26.489+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=welcome_disabled group_id=QQ-Group:2477404554 user_id=QQ:2170525750
+2026-11-24T20:23:41.726+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 好吧并没有什么屁用笑死我了
+2026-11-24T20:23:50.305+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 老板 咋这样
+2026-11-24T20:24:05.855+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:   好像没有吧我去
+2026-11-24T20:24:29.759+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 现在也是页面显示也是群那是多人聊天🤔
+2026-11-24T20:24:39.983+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 老板咋这么不给面子
+2026-11-24T20:24:57.443+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 虽然刚刚拿朋友的bot测试了一下也不说话
+2026-11-24T20:24:58.328+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 草
+2026-11-24T20:24:59.845+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T20:25:07.423+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 不是老板一个人的问题
+2026-11-24T20:25:14.772+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 但是去年是会说的x
+2026-11-24T20:25:27.347+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot off
+2026-11-24T20:25:27.349+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346):  .bot off
+2026-11-24T20:25:27.540+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: omg……
+2026-11-24T20:25:29.443+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: <双子分身复制器>中弹，退出AR。
+2026-11-24T20:25:32.112+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 错怪老板了对不起
+2026-11-24T20:25:36.408+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: orz
+2026-11-24T20:25:37.583+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot on
+2026-11-24T20:25:37.585+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346):  .bot on
+2026-11-24T20:25:38.939+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: Sunrise, Parabellum.
+2026-11-24T20:25:39.457+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-24T20:25:51.195+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome set test
+2026-11-24T20:25:51.197+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346): .welcome set test
+2026-11-24T20:25:52.488+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 当前欢迎语设定为:
+test
+入群欢迎语已自动打开(注意，会在bot off时起效)
+2026-11-24T20:26:11.942+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=welcome_disabled group_id=QQ-Group:4262046948 user_id=QQ:2170525750
+2026-11-24T20:26:13.226+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: test
+2026-11-24T20:26:18.559+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: ………？
+2026-11-24T20:26:23.564+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 他咋会说啊
+2026-11-24T20:26:30.205+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 那我的咋不会
+2026-11-24T20:26:45.298+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 诶我草
+2026-11-24T20:26:54.076+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 拿了另一个bot又试了一下
+2026-11-24T20:27:18.175+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T20:27:37.190+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 这个就会说
+2026-11-24T20:27:39.794+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 咋回事
+2026-11-24T20:27:53.569+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 不过说明还是有机会的让我研究研究…
+2026-11-24T20:30:48.484+0800	INFO	main	dice/platform_adapter_lagrange_helper.go:411	无法从云端获取SignInfo，即将读取本地缓存数据, 原因: Get "https://d1.sealdice.com/sealsign/signinfo.json?v=1795523445": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-11-24T21:15:03.902+0800	INFO	main	dice/platform_adapter_lagrange_helper.go:411	无法从云端获取SignInfo，即将读取本地缓存数据, 原因: Get "https://d1.sealdice.com/sealsign/signinfo.json?v=1795526100": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-11-24T21:27:57.459+0800	WARN	main	api/conn.go:417	relogin 2becd8f3-c990-40b4-8876-3c84ca6170f6
+2026-11-24T21:28:07.793+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T21:28:22.756+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T21:28:23.765+0800	INFO	main	dice/platform_adapter_milky_helper.go:248	Milky 尝试连接
+2026-11-24T21:28:23.808+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T21:29:23.060+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 回来了
+2026-11-24T21:29:25.313+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T21:29:27.448+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: phillip
+2026-11-24T21:29:38.516+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T21:29:41.638+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 难绷
+2026-11-24T21:29:50.116+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 难道我没开
+2026-11-24T21:29:53.353+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .bot about
+2026-11-24T21:29:53.368+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): SealDice 1.6.1+20260810
+供职于6个群，其中5个处于开启状态。
+群内工作状态: 关闭
+2026-11-24T21:29:54.764+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: SealDice 1.5.1+20251010
+最新版本: 1.6.1+20260810
+
+既是警督，也是海豹。当前负责676个群的掷骰任务。
+群内工作状态: 开启
+2026-11-24T21:29:55.095+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: SealDice 1.5.1-dev+20260704.0038079
+最新版本: 1.6.1+20260810
+
+供职于11个群，其中9个处于开启状态。
+群内工作状态: 关闭
+2026-11-24T21:29:56.168+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 20ms | 配置文件 0ms | 群组/玩家 18ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T21:30:10.850+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot on
+2026-11-24T21:30:10.882+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): SealDice 已启用 1.6.1+20260810
+2026-11-24T21:30:23.176+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome show
+2026-11-24T21:30:23.181+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 当前欢迎语:
+Always nice to see a new face joining us, soldier.
+状态: 开启
+2026-11-24T21:30:24.445+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 当前欢迎语:
+test
+状态: 开启
+2026-11-24T21:30:26.152+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 2ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T21:30:36.401+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=welcome_disabled group_id=QQ-Group:4262046948 user_id=QQ:2170525750
+2026-11-24T21:30:37.676+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: test
+2026-11-24T21:31:15.220+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T21:35:56.742+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome on
+2026-11-24T21:35:56.744+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 入群欢迎语已打开
+2026-11-24T21:35:57.917+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 入群欢迎语已打开
+2026-11-24T21:36:26.173+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T21:36:36.224+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=welcome_disabled group_id=QQ-Group:4262046948 user_id=QQ:2170525750
+2026-11-24T21:36:37.658+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: test
+2026-11-24T21:40:38.043+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .ext
+2026-11-24T21:40:38.046+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 检测到以下扩展(名称-版本-作者)：
+1. [开][官方]coc7  - 1.0.0 - 木落
+2. [开][官方]log  - 1.0.1 - 木落
+3. [开][官方]fun  - 1.1.0 - 木落
+4. [开][官方]deck  - 1.0.0 - 木落
+5. [开][官方]reply  - 1.2.0 - 木落
+6. [开][官方]dnd5e  - 1.0.0 - 木落
+7. [开][官方]story  - 1.0.1 - 木落
+8. [开][官方]core  - 1.0.0 - SealDice-Team
+使用命令: .ext <扩展名> on/off 可以在当前群开启或关闭某扩展。
+使用命令: .ext all on/off 可以在当前群开启或关闭全部扩展。
+命令: .ext <扩展名> 可以查看扩展介绍及帮助
+2026-11-24T21:40:39.293+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 检测到以下扩展(名称-版本-作者)：
+1. [开][官方]coc7  - 1.0.0 - 木落
+2. [开][官方]log  - 1.0.1 - 木落
+3. [开][官方]fun  - 1.1.0 - 木落
+4. [开][官方]deck  - 1.0.0 - 木落
+5. [开][官方]reply  - 1.2.0 - 木落
+6. [开][官方]dnd5e  - 1.0.0 - 木落
+7. [开][官方]story  - 1.0.1 - 木落
+8. [关][官方]core  - 1.0.0 - SealDice-Team
+9. [开]dnd5e-spell-helper  - 1.1.0 - JustAnotherID
+10. [开]whg  - 1.0.0 - 浣熊旅記
+11. [开]enhanced-dnd  - 1.2.1 - SzzRain
+12. [开]vaesen  - 1.2.0 - 浣熊旅記
+13. [开]喵苏鲁模版卡  - 1.0.0 - 西瓜咕噜
+14. [关]暗夜刀锋  - 1.0.0 - 星尘
+15. [开]绿色三角洲  - 1.0.1 - 狼,bug人
+16. [开]announcement  - 1.0.1-re - 檀轶步棋
+使用命令: .ext <扩展名> on/off 可以在当前群开启或关闭某扩展。
+使用命令: .ext all on 可以在当前群开启全部扩展。
+命令: .ext <扩展名> 可以查看扩展介绍及帮助
+2026-11-24T21:40:56.187+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T21:41:03.441+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .ext fun
+2026-11-24T21:41:03.445+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): > [fun] 版本1.1.0 作者木落
+> 功能扩展，主要提供快捷指令、ping、welcome等额外指令，同时也包括今日人品、智能鸽子等娱乐相关指令。同时，小众规则指令暂时也放在本扩展中
+提供指令:
+.&/a <快捷指令名> [参数] // 执行对应快捷指令
+.& help // 查看帮助
+// 定义快捷指令见 .alias 命令
+.alias <别名> <指令> // 将 .&<别名> 定义为指定指令的快捷触发方式
+.alias --my <别名> <指令> // 将 .&<别名> 定义为个人快捷指令
+.alias del/rm <别名> // 删除群快捷指令
+.alias del/rm --my <别名> // 删除个人快捷指令
+.alias show/list // 显示目前可用的快捷指令
+.alias help // 查看帮助
+// 执行快捷命令见 .& 命令
+.check // 生成海豹校验码，可用于在官网校验是否是可信海豹
+.check --plain // 生成 ASCII 字符的海豹校验码
+.drl new 10 5# // 在当前群组创建一个面数为 10，能抽取 5 次的骰池
+.drl // 抽取当前群组的骰池
+.drlh //抽取当前群组的骰池，结果私聊发送
+.dx 3c4
+.ek <技能名称>[+<奖励骰>] 判定值
+.ek 检索 // 骰“检索”等级个d10，计算成功数
+.ek 检索+2 // 在上一条基础上加骰2个d10
+.ek 检索 6  // 骰“检索”等级个d10，计算小于6的骰个数
+.ek 检索 知力+检索 // 骰”检索“，判定线为”知力+检索“
+.ek 5 4 // 骰5个d10，判定值4
+.ek 检索2 // 未录卡情况下判定2级检索
+.ek 共鸣 6 // 共鸣判定，成功后手动st共鸣+N
+
+.ekgen [<数量>] // 制卡指令，生成<数量>组人物属性，最高为10次
+.gugu 来源 // 获取一个随机的咕咕理由，带上来源可以看作者
+.jrrp 获得一个D100随机值，一天内不会变化
+.jsr 3# 10 // 投掷 10 面骰 3 次，结果不重复。结果存入骰池并可用 .drl 抽取。
+.ping // 触发发送一条回复
+.rsr <骰数> // 暗影狂奔
+.send // 向骰主留言
+.text <文本模板> // 文本指令，例: .text 看看手气: {1d16}
+.ww 10a5 // 也可使用.r 10a5替代
+.ww 10a5k6m7 // a加骰线 k成功线 m面数
+.ww 10 // 骰10a10(默认情况下)
+.ww set k6 // 修改成功线为6(当前群)
+.ww set a8k6m9 // 修改其他默认设定
+.ww set clr // 取消修改
+.welcome on // 开启
+.welcome off // 关闭
+.welcome show // 查看当前欢迎语
+.welcome set <欢迎语> // 设定欢迎语
+
+2026-11-24T21:41:04.854+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: [ 1 / 2 ]
+> [fun] 版本1.1.0 作者木落
+> 功能扩展，主要提供快捷指令、ping、welcome等额外指令，同时也包括今日人品、智能鸽子等娱乐相关指令。同时，小众规则指令暂时也放在本扩展中
+提供命令:
+.&/a <快捷指令名> [参数] // 执行对应快捷指令
+.& help // 查看帮助
+// 定义快捷指令见 .alias 命令
+.alias <别名> <指令> // 将 .&<别名> 定义为指定指令的快捷触发方式
+.alias --my <别名> <指令> // 将 .&<别名> 定义为个人快捷指令
+.alias del/rm <别名> // 删除群快捷指令
+.alias del/rm --my <别名> // 删除个人快捷指令
+.alias show/list // 显示目前可用的快捷指令
+.alias help // 查看帮助
+// 执行快捷命令见 .& 命令
+.check // 生成海豹校验码，可用于在官网校验是否是可信海豹
+.check --plain // 生成 ASCII 字符的海豹校验码
+.drl new 10 5# // 在当前群组创建一个面数为 10，能抽取 5 次的骰池
+.drl // 抽取当前群组的骰池
+.drlh //抽取当前群组的骰池，结果私聊发送
+.dx 3c4
+.ek <技能名称>[+<奖励骰>] 判定值
+.ek 检索 // 骰“检索”等级个d10，计算成功数
+.ek 检索+2 // 在上一条基础上加骰2个d10
+.ek 检索 6  // 骰“检索”等级个d10，计算小于6的骰个数
+.ek 检索 知力+检索 // 骰”检索“，判定线为”知力+检索“
+.ek 5 4 // 骰5个d10，判定值4
+.ek 检索2 // 未录卡情况下判定2级检索
+.ek 共鸣 6 // 共鸣判定，成功后手动st共鸣+N
+2026-11-24T21:41:05.329+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: [ 2 / 2 ]
+.ekgen [<数量>] // 制卡指令，生成<数量>组人物属性，最高为10次
+.gugu 来源 // 获取一个随机的咕咕理由，带上来源可以看作者
+.jrrp 获得一个D100随机值，一天内不会变化
+.jsr 3# 10 // 投掷 10 面骰 3 次，结果不重复。结果存入骰池并可用 .drl 抽取。
+.ping // 触发发送一条回复
+.rsr <骰数> // 暗影狂奔
+.send // 向骰主留言
+.text <文本模板> // 文本指令，例: .text 看看手气: {1d16}
+.ww 10a5 // 也可使用.r 10a5替代
+.ww 10a5k6m7 // a加骰线 k成功线 m面数
+.ww 10 // 骰10a10(默认情况下)
+.ww set k6 // 修改成功线为6(当前群)
+.ww set a8k6m9 // 修改其他默认设定
+.ww set clr // 取消修改
+.welcome on // 开启
+.welcome off // 关闭
+.welcome show // 查看当前欢迎语
+.welcome set <欢迎语> // 设定欢迎语
+2026-11-24T21:41:26.190+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 2ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T22:19:28.878+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot off
+2026-11-24T22:19:28.883+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346):  .bot off
+2026-11-24T22:19:30.122+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 我不在的时候，尽量不要破坏东西。明天见。
+2026-11-24T22:19:40.577+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome off
+2026-11-24T22:19:40.579+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 入群欢迎语已关闭
+2026-11-24T22:19:56.271+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 9ms | 配置文件 0ms | 群组/玩家 4ms (群1/1, 玩家1/4) | 属性 0ms | EP 4ms (1个)
+2026-11-24T22:20:11.150+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome set Welcome test.
+2026-11-24T22:20:11.154+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 当前欢迎语设定为:
+Welcome test.
+入群欢迎语已自动打开(注意，会在bot off时起效)
+2026-11-24T22:20:21.062+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome on
+2026-11-24T22:20:21.064+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 入群欢迎语已打开
+2026-11-24T22:20:26.267+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T22:20:28.158+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome show
+2026-11-24T22:20:28.160+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 当前欢迎语:
+Welcome test.
+状态: 开启
+2026-11-24T22:20:49.445+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=welcome_disabled group_id=QQ-Group:4262046948 user_id=QQ:2170525750
+2026-11-24T22:20:50.829+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: test
+2026-11-24T22:20:56.271+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 4ms | 配置文件 0ms | 群组/玩家 3ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T22:21:09.171+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome show
+2026-11-24T22:21:09.174+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 当前欢迎语:
+Welcome test.
+状态: 开启
+2026-11-24T22:21:26.271+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 2ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T22:27:01.150+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot on
+2026-11-24T22:27:01.152+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346):  .bot on
+2026-11-24T22:27:03.061+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 双子分身复制器已启动。友情提示，我的全息投影可不挡子弹。
+2026-11-24T22:27:14.299+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome set Welcome test.
+2026-11-24T22:27:14.301+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 当前欢迎语设定为:
+Welcome test.
+入群欢迎语已自动打开(注意，会在bot off时起效)
+2026-11-24T22:27:15.831+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 当前欢迎语设定为:
+Welcome test.
+入群欢迎语已自动打开(注意，会在bot off时起效)
+2026-11-24T22:27:26.295+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T22:27:34.274+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=welcome_disabled group_id=QQ-Group:4262046948 user_id=QQ:2170525750
+2026-11-24T22:27:35.468+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: test
+2026-11-24T22:35:35.375+0800	INFO	main	dice/im_session.go:204	群组扩展初始化: QQ-Group:1137510358, 扩展数 8 -> 8 (新激活 0)
+2026-11-24T22:35:35.378+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1137510358)内<Vandring>(QQ:1621743346)的指令: .welcome set Welcome test
+2026-11-24T22:35:35.380+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1137510358): 当前欢迎语设定为:
+Welcome test
+入群欢迎语已自动打开(注意，会在bot off时起效)
+2026-11-24T22:35:43.990+0800	INFO	main	dice/im_session.go:1741	检查是否需要迎新: need_welcome=false reason=welcome_disabled group_id=QQ-Group:2479687638 user_id=QQ:2170525750
+2026-11-24T22:35:56.320+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 8ms | 配置文件 0ms | 群组/玩家 6ms (群1/1, 玩家1/1) | 属性 0ms | EP 2ms (1个)
+2026-11-24T22:47:39.809+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T22:47:39.854+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T22:47:40.866+0800	INFO	main	dice/platform_adapter_lagrange_helper.go:374	已自动清理内置客户端目录: data\default\extra\milky-2becd8f3-c990-40b4-8876-3c84ca6170f6
+2026-11-24T22:47:40.872+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T22:48:18.330+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T22:48:24.571+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T22:48:40.694+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T22:48:41.718+0800	INFO	main	dice/platform_adapter_milky_helper.go:248	Milky 尝试连接
+2026-11-24T22:48:41.751+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T22:49:01.263+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T22:49:01.321+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T22:49:02.332+0800	INFO	main	dice/platform_adapter_lagrange_helper.go:374	已自动清理内置客户端目录: data\default\extra\milky-0fbf3b12-1a16-4615-93d5-b82d2ba002b2
+2026-11-24T22:49:02.338+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T22:49:17.454+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T22:49:33.964+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T22:49:50.622+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T22:49:51.631+0800	INFO	main	dice/platform_adapter_milky_helper.go:248	Milky 尝试连接
+2026-11-24T22:49:51.725+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-24T22:50:55.238+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: phillip
+2026-11-24T22:50:55.240+0800	INFO	main	dice/ext_reply.go:290	自定义回复[reply.yaml]: 条件满足
+2026-11-24T22:50:55.248+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Workplace manners, soldier.
+2026-11-24T22:50:56.349+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 1ms | 配置文件 0ms | 群组/玩家 0ms (群1/1, 玩家0/4) | 属性 0ms | EP 0ms (1个)
+2026-11-24T22:51:13.460+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome off
+2026-11-24T22:51:13.462+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 入群欢迎语已关闭
+2026-11-24T22:51:15.563+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 入群欢迎语已关闭
+2026-11-24T22:51:26.351+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T22:51:28.441+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot off
+2026-11-24T22:51:28.443+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346):  .bot off
+2026-11-24T22:51:30.499+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: <双子分身复制器>中弹，退出AR。
+2026-11-24T22:51:41.558+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome set Welcome test
+2026-11-24T22:51:41.560+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 当前欢迎语设定为:
+Welcome test
+入群欢迎语已自动打开(注意，会在bot off时起效)
+2026-11-24T22:51:50.207+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome on
+2026-11-24T22:51:50.209+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 入群欢迎语已打开
+2026-11-24T22:51:56.353+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/4) | 属性 0ms | EP 1ms (1个)
+2026-11-24T22:51:58.949+0800	INFO	main	dice/im_session.go:1753	检查是否需要迎新: need_welcome=true reason=welcome_enabled group_id=QQ-Group:1040821476 user_id=QQ:2170525750
+2026-11-24T22:51:58.952+0800	INFO	main	dice/im_session.go:1770	发送迎新消息: group_id=QQ-Group:1040821476 user_id=QQ:2170525750 text="Welcome test"
+2026-11-24T22:51:59.286+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Welcome test
+2026-11-24T22:52:00.292+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: test
+2026-11-24T22:52:26.356+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 5ms | 配置文件 0ms | 群组/玩家 2ms (群1/1, 玩家0/5) | 属性 0ms | EP 3ms (1个)
+2026-11-24T23:01:56.403+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我的妈呀
+2026-11-24T23:02:03.220+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 又高强度debug一晚上
+2026-11-24T23:02:28.338+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: phillip
+2026-11-24T23:02:28.340+0800	INFO	main	dice/ext_reply.go:290	自定义回复[reply.yaml]: 条件满足
+2026-11-24T23:02:28.341+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): Workplace manners, soldier.
+2026-11-24T23:02:33.821+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的指令: .welcome set Always nice to see a new face joining us, soldier.
+2026-11-24T23:02:33.825+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): 当前欢迎语设定为:
+Always nice to see a new face joining us, soldier.
+入群欢迎语已自动打开(注意，会在bot off时起效)
+2026-11-24T23:02:45.109+0800	INFO	main	dice/im_session.go:1753	检查是否需要迎新: need_welcome=true reason=welcome_enabled group_id=QQ-Group:1135227274 user_id=QQ:2170525750
+2026-11-24T23:02:45.111+0800	INFO	main	dice/im_session.go:1770	发送迎新消息: group_id=QQ-Group:1135227274 user_id=QQ:2170525750 text="Always nice to see a new face joining us, soldier."
+2026-11-24T23:02:45.229+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): Always nice to see a new face joining us, soldier.
+2026-11-24T23:02:52.759+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 现在可以了
+2026-11-24T23:02:56.378+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 2ms (群1/1, 玩家1/3) | 属性 0ms | EP 1ms (1个)
+2026-11-24T23:02:58.189+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我真晕了
+2026-11-24T23:03:02.010+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 吓死了我以为老大还没下班……
+2026-11-24T23:03:11.163+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 赢！
+2026-11-24T23:03:42.970+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 如果要用一句话概括
+2026-11-24T23:04:08.994+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 就是部署骰子的时候要选择Yogurt协议而不是lagrange.milky协议
+2026-11-24T23:04:45.956+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 😮😮如此……（晕）
+2026-11-24T23:04:54.742+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: lagrange.milky会导致他识别不到正确的群号，他就会以为是另一个不存在的群进人而不是我们这个群进人
+2026-11-24T23:05:03.367+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 所以我们群进人他就没反应
+2026-11-24T23:05:13.977+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 好笨…… 
+2026-11-24T23:05:18.001+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T23:05:25.201+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我服了啊啊
+2026-11-24T23:05:57.334+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 没事至少以后中尉不会这样
+2026-11-24T23:05:59.148+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 感觉这个好复杂orz
+2026-11-24T23:06:04.255+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T23:06:23.125+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  上班debug下班还是debug
+2026-11-24T23:06:26.706+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  加油lt……聪明一点……
+2026-11-24T23:06:43.346+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  太辛苦了吧（揉搓）
+2026-11-24T23:07:05.432+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 给小老板debug是为爱发电了
+2026-11-24T23:07:08.001+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T23:07:10.744+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 在暗影当程序员（什）belike
+2026-11-24T23:07:28.069+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 想必老板不会写代码（吧
+2026-11-24T23:07:41.334+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 不过他会操作导弹系统诶
+2026-11-24T23:07:41.591+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 可能会有这方面的需要🤔而且感觉会随时被拉去加班（？）
+2026-11-24T23:08:02.561+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 因为他们业务忙的时间应该都挺阴间的
+2026-11-24T23:08:23.372+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  shadow一堆高科技设备
+2026-11-24T23:08:37.079+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  🆘
+2026-11-24T23:08:47.117+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 总得有人先弄懂怎么用吧
+2026-11-24T23:08:47.494+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 睡到一半被薅起来修bug
+2026-11-24T23:08:56.733+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 结果发现其实只是鼠标没电了
+2026-11-24T23:08:57.412+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  听起来好惨
+2026-11-24T23:09:03.998+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 加薪！
+2026-11-24T23:09:10.242+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  ……
+2026-11-24T23:09:26.483+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-24T23:09:34.231+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: （真实程序员笑话（虽然不是我亲身经历
+2026-11-24T23:09:45.068+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 不亚于老板把你拖起来让你重睡
+2026-11-24T23:10:02.497+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 不过能解决的问题都是好问题
+2026-11-24T23:10:07.492+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我真这么觉得
+2026-11-24T23:10:09.287+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T23:10:13.884+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 还是挺有成就感的
+2026-11-24T23:10:14.712+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 这也是
+2026-11-24T23:10:25.052+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 总比真的忙一晚上强
+2026-11-24T23:10:43.848+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 确实
+2026-11-24T23:11:01.414+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 然后写台词就一拖再拖因为我想不出来怎么写
+2026-11-24T23:11:51.777+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 看了两天怎么部署怎么配置怎么debug，明明已经可以正常用了但是我为了逃避写台词又去看进阶版部署方法
+2026-11-24T23:11:53.496+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 草
+2026-11-24T23:11:55.127+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我觉得可以拟定一个场景🤔
+2026-11-24T23:12:15.209+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 比如搞个暗影摸鱼小群
+2026-11-24T23:12:23.320+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 老板在里面睁一只眼闭一只眼
+2026-11-24T23:12:31.796+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 聊嗨了可能就让你去工作了
+2026-11-24T23:12:32.122+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我感觉范围还是相对比较宽泛的，因为你不知道人家会问什么
+2026-11-24T23:12:40.347+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 偶尔老板加入摸鱼
+2026-11-24T23:12:42.624+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 像我以前会问
+2026-11-24T23:12:50.885+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的指令: .ra 明天吃面50
+2026-11-24T23:12:50.911+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): <Vandring>的"明天吃面50"检定结果为: D100=17/50 困难成功
+2026-11-24T23:12:56.398+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/3) | 属性 0ms | EP 1ms (1个)
+2026-11-24T23:13:00.839+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 什
+2026-11-24T23:13:02.011+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 成功，所以明天吃面
+2026-11-24T23:13:09.380+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: x
+2026-11-24T23:13:13.968+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 这样用吗……
+2026-11-24T23:13:18.105+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 对…
+2026-11-24T23:13:20.511+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T23:13:29.648+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 其实也可以呢……
+2026-11-24T23:14:18.353+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: D100指的是一个有100面的骰子，所以设置50就是骰子扔出1-50就是成功，51-100就是失败，这样成功失败概率相同
+2026-11-24T23:14:19.549+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我以为是唠嗑，原来还有功能性
+2026-11-24T23:14:37.464+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 所以我就喜欢设置50然后让他帮我决定一些事情x
+2026-11-24T23:14:49.649+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 比如吃不吃面的问题
+2026-11-24T23:14:55.493+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 老板骰子
+2026-11-24T23:15:13.129+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 或者买彩票
+2026-11-24T23:15:22.613+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 让他给我选数字
+2026-11-24T23:15:25.540+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 然后我买
+2026-11-24T23:15:28.530+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: （就没中过
+2026-11-24T23:16:19.738+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .welcome set Always nice to see a new face joining us, soldier.
+2026-11-24T23:16:19.740+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 当前欢迎语设定为:
+Always nice to see a new face joining us, soldier.
+入群欢迎语已自动打开(注意，会在bot off时起效)
+2026-11-24T23:16:26.407+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 2ms (群1/1, 玩家1/5) | 属性 0ms | EP 1ms (1个)
+2026-11-24T23:16:31.841+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 诶老板财运分点呢……
+2026-11-24T23:16:32.116+0800	INFO	main	dice/im_session.go:1753	检查是否需要迎新: need_welcome=true reason=welcome_enabled group_id=QQ-Group:1040821476 user_id=QQ:2170525750
+2026-11-24T23:16:32.117+0800	INFO	main	dice/im_session.go:1770	发送迎新消息: group_id=QQ-Group:1040821476 user_id=QQ:2170525750 text="Always nice to see a new face joining us, soldier."
+2026-11-24T23:16:32.401+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Always nice to see a new face joining us, soldier.
+2026-11-24T23:16:33.329+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: test
+2026-11-24T23:16:45.260+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T23:16:51.815+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 老板自己有钱就看不上我的10块钱彩票吗…
+2026-11-24T23:16:56.408+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家0/5) | 属性 0ms | EP 2ms (1个)
+2026-11-24T23:16:59.894+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 那功能性老板的话台词确实不太好写了
+2026-11-24T23:17:05.431+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  咋这样
+2026-11-24T23:17:09.120+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 蚊子腿也是肉
+2026-11-24T23:17:20.544+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 我从八点钟研究到现在…
+2026-11-24T23:17:39.768+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 甚至闲鱼找了个做代部署的人问他也不懂
+2026-11-24T23:18:02.957+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 最后ChatGPT指出了关键细节，虽然没有提供具体方法但是确实找到了可能的方向
+2026-11-24T23:18:05.022+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 总之就是
+2026-11-24T23:19:24.115+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  不过骰子基本上就是成功失败，大成功大失败，这种
+2026-11-24T23:19:50.795+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 可以按不同的成功/失败程度写一些情绪起伏不同的话
+2026-11-24T23:20:33.514+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 🤔🤔🤔这样的话稍微有点可以写的思路了诶
+2026-11-24T23:20:40.627+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 你也来试试吧
+2026-11-24T23:20:42.307+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T23:21:29.956+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot on
+2026-11-24T23:21:29.958+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346):  .bot on
+2026-11-24T23:21:31.348+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 太阳升起，准备战斗。
+2026-11-24T23:21:43.914+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .ra 测试50
+2026-11-24T23:21:43.928+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): <Vandring>的"测试50"检定结果为: D100=39/50 成功
+2026-11-24T23:21:45.121+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 着手处理Vandring的测试50检定：
+ D100=92/50 失败。我们不可能拯救整个世界，你明白的。
+2026-11-24T23:21:56.002+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot off
+2026-11-24T23:21:56.008+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): <Shadow 0-1> 停止服务
+2026-11-24T23:21:56.422+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/5) | 属性 0ms | EP 1ms (1个)
+2026-11-24T23:22:03.801+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .ra 测试50
+2026-11-24T23:22:03.803+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346): .ra 测试50
+2026-11-24T23:22:04.782+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 着手处理Vandring的测试50检定：
+ D100=59/50 失败。我们不可能拯救整个世界，你明白的。
+2026-11-24T23:22:11.712+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .ra 测试50
+2026-11-24T23:22:11.714+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346): .ra 测试50
+2026-11-24T23:22:13.092+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 着手处理Vandring的测试50检定：
+ D100=25/50 困难成功。很好，就这样继续下去吧。
+2026-11-24T23:22:16.476+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .ra 测试50
+2026-11-24T23:22:16.478+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346): .ra 测试50
+2026-11-24T23:22:17.506+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 着手处理Vandring的测试50检定：
+ D100=57/50 失败。我们不可能拯救整个世界，你明白的。
+2026-11-24T23:22:20.059+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .ra 测试50
+2026-11-24T23:22:20.061+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346): .ra 测试50
+2026-11-24T23:22:21.329+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 着手处理Vandring的测试50检定：
+ D100=70/50 失败。可能性很渺茫，不过我们到底尝试过了。
+2026-11-24T23:22:27.960+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .ra 测试50
+2026-11-24T23:22:27.962+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346): .ra 测试50
+2026-11-24T23:22:28.986+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 着手处理Vandring的测试50检定：
+ D100=70/50 失败。需要谨慎行事。
+2026-11-24T23:22:58.015+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 大概就像这样
+2026-11-24T23:22:58.728+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 草
+2026-11-24T23:23:01.757+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 
+2026-11-24T23:23:07.307+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 不过这个给我一堆失败（
+2026-11-24T23:23:52.411+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 哦哦哦，完全理解了😮😮😮
+2026-11-24T23:24:39.240+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 大概就是拿捏语气给不同失败/成功程度写个结算语音啊😮
+2026-11-24T23:24:58.604+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 是哦 就像一个结算语音
+2026-11-24T23:25:05.142+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 这么说的话确实
+2026-11-24T23:25:38.763+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 想起老板以前当战区播报的时候…但是那会我都没怎么打战区呃呃
+2026-11-24T23:26:10.438+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 那时候结算他应该蛮多逼话的 我记得赢了的话他会评价队伍里每个人 草
+2026-11-24T23:26:37.974+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 还有逐一点评草
+2026-11-24T23:31:59.505+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T23:32:11.695+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 结果这一顿debug使我非常亢奋
+2026-11-24T23:32:23.181+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 完全不困 十一点半了
+2026-11-24T23:32:31.087+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 怎么会这样兴奋起来……
+2026-11-24T23:32:39.714+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 亢奋 亢奋
+2026-11-24T23:32:41.852+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T23:32:45.572+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我服了……小老板你看你惹的祸
+2026-11-24T23:32:51.568+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 感觉应该谈不上兴奋
+2026-11-24T23:32:58.212+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 否则好像有点太喜欢上班了
+2026-11-24T23:34:31.225+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 喜欢上班听起来好美好……
+2026-11-24T23:34:49.409+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 嗯……
+2026-11-24T23:34:49.666+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 啊啊啊啊啊啊啊不
+2026-11-24T23:34:56.551+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-24T23:34:59.935+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 人还是不要喜欢上班…
+2026-11-24T23:35:04.097+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 好好笑我服了
+2026-11-24T23:35:28.410+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 喜欢上班就有上不完的班
+2026-11-24T23:35:31.284+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T23:35:35.531+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 不……
+2026-11-24T23:35:41.814+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-24T23:36:12.502+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 不过如果上班时长合理薪资待遇也还行的话确实也…没啥不好
+2026-11-24T23:36:32.914+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 🤔那倒是……
+2026-11-24T23:36:39.292+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 至少不会像学生一样都不能玩手机x
+2026-11-24T23:36:50.259+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 不过这个条件在现在的环境来看实在难找吧orz
+2026-11-24T23:36:56.403+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  最崩溃……
+2026-11-24T23:36:57.709+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 还能赚钱孝自推
+2026-11-24T23:37:02.046+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T23:37:22.061+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我推明明比我有钱很多吧为什么我一直在花
+2026-11-24T23:37:35.487+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  是的🆘真的很难找
+2026-11-24T23:37:54.822+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 但是老大是理工科我估计会还好啦（
+2026-11-24T23:38:30.665+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我今年三月开始和我一个朋友一起找工作，我专业算工科吧，她是学传媒的
+2026-11-24T23:38:57.487+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  可恶我们已经花了够多钱了，这几个男的倒是把钱花给我们啊
+2026-11-24T23:39:06.032+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 然后我到6月找到了工作，9月又跳槽到我现在这个因为它给得更多（
+2026-11-24T23:39:09.777+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  希望是这样orz
+2026-11-24T23:39:10.276+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我朋友现在还在找…
+2026-11-24T23:39:20.610+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: ……
+2026-11-24T23:39:27.030+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 传媒好难……
+2026-11-24T23:39:38.918+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我都不敢跟她多聊说实话
+2026-11-24T23:39:40.796+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T23:39:49.845+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 这样看理工科确实好一些啊orz
+2026-11-24T23:40:09.344+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 本来她入坑了cod有话题聊 可以避开我有工作她没有的事实
+2026-11-24T23:40:33.678+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 但是她推柯尼格而且也没有特别热衷于同人和制品啥的
+2026-11-24T23:40:52.729+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 然后我就逐渐不知道说啥现在也不太敢多说🆘
+2026-11-24T23:41:20.675+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  相比之下肯定还是有优势的…
+2026-11-24T23:41:45.676+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  这也太……
+2026-11-24T23:41:59.292+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 此局难解……
+2026-11-24T23:42:19.914+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 可能得等朋友找到工作才能恢复正常唠嗑（什）
+2026-11-24T23:42:21.468+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 而且她因为没工作所以都晚上很晚睡 白天到下午起床
+2026-11-24T23:42:28.494+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 跟她发消息就有时间差
+2026-11-24T23:43:02.944+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 原地获得美国作息…
+2026-11-24T23:43:05.819+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 逐渐理解他们网上说有工作的会和没工作的渐行渐远…🆘
+2026-11-24T23:43:36.081+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 原来是各种意义上的渐行渐远吗
+2026-11-24T23:43:44.898+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  啊啊我也是很希望她能找到工作 这么久了
+2026-11-24T23:43:57.200+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 物理距离和时间，话题和聊天数量频率
+2026-11-24T23:44:03.044+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 对…
+2026-11-24T23:44:12.712+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 朋友加油啊……
+2026-11-24T23:44:29.686+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 而且没工作就只能住家里 完全受制于人 我还没找到工作的时候家里氛围也是剑拔弩张
+2026-11-24T23:44:39.263+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 搬出去之后就很和谐了
+2026-11-24T23:45:39.397+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 朋友和家里矛盾也挺大但是我也确实没啥能做的🆘我之前说如果她来江浙沪找工作可以住我这，因为我现在一个人住
+2026-11-24T23:45:46.712+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 除此之外也不知道能干嘛了
+2026-11-24T23:46:08.765+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  其实我感觉这已经算是能提供的最大帮助了
+2026-11-24T23:46:15.010+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 租房还是蛮贵的
+2026-11-24T23:46:21.448+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 是的（（
+2026-11-24T23:46:31.844+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 朋友加油啊……
+2026-11-24T23:46:41.192+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 确实…
+2026-11-24T23:46:41.620+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 可恶的经济快给我向上走……
+2026-11-24T23:46:50.615+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 老大啥时候毕业
+2026-11-24T23:47:04.824+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 说不定到你毕业的时候经济又好了…！
+2026-11-24T23:47:31.670+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我现在是大三🤔之后会考研这样不过考的是学硕不知道之后这个方向怎么样orz
+2026-11-24T23:47:55.791+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 哦哦！还要考研
+2026-11-24T23:48:18.896+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 虽然我看有人说本科学历能找到工作就直接工作但是我觉得研究生学历还是挺有用的…
+2026-11-24T23:48:30.030+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 对！想再上会学（某种程度上来说是在逃避工作（目移）
+2026-11-24T23:48:35.064+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我现在这个工作是要求至少研究生
+2026-11-24T23:48:52.639+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 如果本科学历的话就算有工作经验也不符合要求…
+2026-11-24T23:49:05.145+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 果然还是得要研究生啊（瘫）
+2026-11-24T23:49:37.218+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 素…
+2026-11-24T23:49:54.842+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 不过我的工作一直在咨询类和科研类这方面
+2026-11-24T23:50:01.216+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 可能比较看重学历？
+2026-11-24T23:50:23.077+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 可恶为什么不能有个无父无母无亲无故的有钱帅老头突然看上我立马和我闪婚突然死掉
+2026-11-24T23:50:28.813+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 其实我单位博士都有不少🆘最低学历硕士
+2026-11-24T23:50:30.544+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-24T23:50:43.671+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  突然死掉的话不帅也可以x
+2026-11-24T23:51:02.234+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 考不考虑读博就交给硕士的我吧！（逃避）
+2026-11-24T23:51:30.218+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  别吧，结婚打啵还是希望可以帅一点（什）
+2026-11-24T23:51:35.337+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我不行了
+2026-11-24T23:51:45.852+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 当然非要忍的话也不是不行（目移）
+2026-11-24T23:52:12.658+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  我感觉专业的科研氛围比较强的话就比较适合提升学历
+2026-11-24T23:52:18.345+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 当然帅的话不死也行（什）
+2026-11-24T23:52:47.909+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 像我专业是地理信息方向的，实业做地理信息非常难做，基本都是各种国家投资科研项目
+2026-11-24T23:53:13.669+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  选了物理导致我的每个期末都像高考orz
+2026-11-24T23:53:13.742+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 但是如果像 呃 我也不知道 比如互联网啥的
+2026-11-24T23:53:36.874+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  我一个室友已经转专业去学计算机了……
+2026-11-24T23:53:52.681+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 感觉未来更光明一点呢……
+2026-11-24T23:54:02.926+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 啊啊转码仍然是很多人的必经之路…
+2026-11-24T23:54:27.642+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我现在就希望以后可以养活自己最好还有点闲钱搞搞同人🙏🏻
+2026-11-24T23:54:29.685+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我也算半转码吧（？）本来我是纯地理的，转到地理信息和数据分析
+2026-11-24T23:54:35.311+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 于是就开始接触写代码…
+2026-11-24T23:54:35.911+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: x
+2026-11-24T23:54:52.696+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  🆘
+2026-11-24T23:55:06.394+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 不管怎么说现在也算是对口吧 
+2026-11-24T23:55:14.826+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 是对的⭕
+2026-11-24T23:55:46.225+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 唉 至少能改明白小老板的bug 也算学的东西有用（？
+2026-11-24T23:56:59.931+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 不行我也闲下来找时间学点其他东西好了……总不能毕业去摆地摊吧……（其实也可以，听说挺赚钱的）
+2026-11-24T23:57:23.906+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 老大会画画可以接稿…
+2026-11-24T23:57:50.366+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 学了电 动力学可以做出需要用电的制品吗（我在说啥
+2026-11-24T23:57:53.734+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 严肃进修考米！（？怎么还在备考）
+2026-11-24T23:58:55.082+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  嗷嗷……现在学的部分微粒多一点，那得是分子制品了（什）
+2026-11-24T23:59:07.513+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 嗯……
+2026-11-24T23:59:13.949+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: …这么小的制品！
+2026-11-24T23:59:14.841+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: （？
+2026-11-24T23:59:21.588+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 真弄出这种东西的话还挺厉害……
+2026-11-24T23:59:26.537+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 就是说啊
+2026-11-24T23:59:34.384+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 要用显微镜看？
+2026-11-24T23:59:40.038+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 不过之前的实验有做那种3D激光摄影
+2026-11-25T00:00:00.607+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 就是3D摄影到玻璃板上那个
+2026-11-25T00:00:05.182+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 🤨
+2026-11-25T00:00:24.026+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-25T00:00:25.673+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 哦哦…（发出假装理解的声音⬅️
+2026-11-25T00:00:32.099+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 这种东西老大刷到过么
+2026-11-25T00:00:39.074+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 诶这个好炫
+2026-11-25T00:00:42.220+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 没刷到过耶
+2026-11-25T00:01:16.436+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我发你
+2026-11-25T00:01:22.792+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 大概会是这种效果
+2026-11-25T00:01:31.481+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 这种倒是可以用来做制品
+2026-11-25T00:01:34.428+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-25T00:01:58.392+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我去
+2026-11-25T00:02:03.638+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 这真的好帅
+2026-11-25T00:02:05.640+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我当时想带gst老鼠干去的（目移）但是老师不让带走成品就没用那个
+2026-11-25T00:02:11.823+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-25T00:02:36.285+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 草草…
+2026-11-25T00:02:51.065+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 否则会有3d老鼠干照片…
+2026-11-25T00:02:59.225+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 对的……
+2026-11-25T00:03:13.448+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我感觉好像还没有人（至少我没见过）用这个做过cod制品呢！
+2026-11-25T00:03:20.139+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:03:53.956+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 不过感觉成本颇高
+2026-11-25T00:04:10.351+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 对的！我也没见过🤤🤤如果以后有时间看看能不能弄一弄试试，应该可以做到，我看有人在家完成过
+2026-11-25T00:04:13.354+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我现在见过成本最高的cod制品是
+2026-11-25T00:04:14.958+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 呃
+2026-11-25T00:04:50.487+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  不过既然学校可以做得起实验应该不会太离谱啊哈哈哈，不过能不能成功就比较悬了
+2026-11-25T00:04:54.903+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:04:56.851+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 这个
+2026-11-25T00:04:59.068+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我看看
+2026-11-25T00:05:00.953+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 要w+
+2026-11-25T00:05:05.423+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我靠
+2026-11-25T00:05:08.864+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: ……
+2026-11-25T00:05:27.130+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  老大这个不知道拍一次要多少钱草
+2026-11-25T00:05:35.113+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我之前看有个Keegan的抱月玉佩团好像也挺贵的
+2026-11-25T00:05:44.979+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 这种珠宝好贵！
+2026-11-25T00:05:56.837+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 确实！
+2026-11-25T00:06:10.907+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  学校舍得给我们做应该不会太贵……嗯…
+2026-11-25T00:06:26.279+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 草草…
+2026-11-25T00:07:05.003+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我当时还在想用这种东西拍光栅卡会不会很有意思
+2026-11-25T00:07:14.907+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 然后突然反应过来其实也是一个平面
+2026-11-25T00:07:46.056+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 只是做了一个和光栅卡功能一样的玻璃光栅卡（目移）
+2026-11-25T00:07:53.423+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  我刚刚也想到光栅卡
+2026-11-25T00:08:17.033+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 但是感觉比光栅卡立体很多
+2026-11-25T00:08:23.950+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 而且光栅卡老看不清楚
+2026-11-25T00:08:25.462+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 🤔
+2026-11-25T00:09:01.766+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  啊啊我非常期待…喜欢这种创新的制品
+2026-11-25T00:09:05.533+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 🤔🤔如果要特别立体清晰的效果可能我得先弄个很真的立体模型🤔
+2026-11-25T00:09:09.108+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 兵人……
+2026-11-25T00:09:25.010+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 是哦…
+2026-11-25T00:09:58.590+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: gst估计会有比较多的现成兵人…？好像见过
+2026-11-25T00:10:10.774+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 对的我在鱼上看到过
+2026-11-25T00:10:15.077+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我最近在严肃思考定做一个老板的bjd
+2026-11-25T00:10:15.827+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 攒攒买一个🤤
+2026-11-25T00:10:19.378+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 但是好贵x
+2026-11-25T00:10:24.979+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 真的好贵……
+2026-11-25T00:10:55.337+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 估计一套下来要3000-4000块…？我也不知道
+2026-11-25T00:10:57.031+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:11:12.890+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: gst好像也是🤔
+2026-11-25T00:11:23.769+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 咦
+2026-11-25T00:11:26.754+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 兵人也这么贵吗
+2026-11-25T00:11:28.528+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我听说自组会便宜一些……
+2026-11-25T00:11:34.022+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 不过好麻烦……
+2026-11-25T00:11:53.387+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 素！就是学新东西学很多
+2026-11-25T00:12:10.178+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 严肃研究！
+2026-11-25T00:12:58.293+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:12:59.045+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:13:09.315+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我前几年玩全境封锁的时候买的兵人
+2026-11-25T00:13:14.987+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 不是自组的
+2026-11-25T00:13:23.677+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 好像1500左右？
+2026-11-25T00:13:26.551+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  这样看起来好帅！
+2026-11-25T00:13:31.771+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 前两天我朋友告诉我……
+2026-11-25T00:13:41.572+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 不过我们全境比较冷门所以可能没那么贵…？
+2026-11-25T00:14:12.590+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: gst一个头雕三千还是四千
+2026-11-25T00:14:16.195+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 给我吓退了
+2026-11-25T00:14:22.890+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 不过那个好像就是比较贵
+2026-11-25T00:14:27.745+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 一个头就要3000吗…
+2026-11-25T00:14:30.255+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 妈呀
+2026-11-25T00:14:37.760+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 全身不得一万
+2026-11-25T00:14:38.702+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 所以最近又重新考虑起来
+2026-11-25T00:14:53.007+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 头印出来还要打磨化妆种头发
+2026-11-25T00:15:03.739+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 身体买一下也要1000多
+2026-11-25T00:15:07.831+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 装备也要配
+2026-11-25T00:15:15.484+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:15:35.882+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我是等23剧情出来的那天晚上刷xhs刷到一个老板的头
+2026-11-25T00:15:45.815+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: （真的只是头，十分惊悚
+2026-11-25T00:15:54.270+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 然后我就突然很想要一个了
+2026-11-25T00:17:46.169+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:18:04.641+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 想象刷xhs首页推荐一路划下来看到这个
+2026-11-25T00:18:05.930+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 不过好真我去
+2026-11-25T00:18:11.784+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  ……
+2026-11-25T00:18:29.896+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 朋友吐槽那天一打开xhs是小老板死状……
+2026-11-25T00:18:45.718+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我唯一一次看到他死状也是xhs
+2026-11-25T00:18:47.866+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 乐
+2026-11-25T00:19:01.744+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 为啥啊拿那张图当封面我真是操了
+2026-11-25T00:19:04.653+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:19:40.586+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 然后帖子本身是在哭他
+2026-11-25T00:19:52.543+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我靠为什么哭他的帖子要拿那张图当封面
+2026-11-25T00:19:55.378+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:20:17.836+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 然后我把浏览记录删了x
+2026-11-25T00:20:30.247+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 🙏🏻
+2026-11-25T00:20:35.812+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 眼不见心不烦……
+2026-11-25T00:20:46.840+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 对（
+2026-11-25T00:20:55.954+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  倒是弄个预警啊……
+2026-11-25T00:21:10.773+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  真的好真…如果能有这么真我也很想拥有…
+2026-11-25T00:21:13.572+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我那天起来一看老大你说要跑路我就说大事不妙了
+2026-11-25T00:21:23.432+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:21:26.028+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 包是出事了
+2026-11-25T00:22:01.928+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 幸好我调理好了还是决定去南京slo
+2026-11-25T00:22:51.966+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我现在觉得买到了bbbs和克鲁栗是非常正确的…
+2026-11-25T00:23:13.994+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 没有输给可恶的iw……嗯…不要低估老大对小老板的感情啊！
+2026-11-25T00:23:20.907+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-25T00:23:21.203+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-25T00:23:21.406+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 确实！
+2026-11-25T00:23:24.340+0800	INFO	main	dice/im_session.go:2341	收到群(QQ-Group:1135227274)内<>(QQ:3814276063)的撤回消息事件: rawId=493
+2026-11-25T00:23:32.117+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:23:39.530+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 好好笑这个
+2026-11-25T00:23:45.792+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 对的
+2026-11-25T00:23:50.330+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 神秘特写
+2026-11-25T00:23:57.260+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 好喜欢这种莫名其妙的表情包
+2026-11-25T00:24:01.427+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 对对
+2026-11-25T00:24:04.821+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我存了一堆
+2026-11-25T00:24:06.920+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-25T00:24:15.948+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 吃草椅子
+2026-11-25T00:24:18.834+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-25T00:24:23.873+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我不行了这个真的好莫名其妙吧
+2026-11-25T00:24:24.602+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 飞天奶牛
+2026-11-25T00:24:32.238+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-25T00:24:36.412+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 异形薯条
+2026-11-25T00:24:40.452+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 笑死我了
+2026-11-25T00:24:45.114+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我好像没有很莫名其妙的
+2026-11-25T00:24:48.024+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:24:48.582+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 诶这个怎么不动
+2026-11-25T00:25:12.465+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:25:19.459+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 有这个陈年老图
+2026-11-25T00:25:40.763+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:25:52.416+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 找不出来了草
+2026-11-25T00:26:00.471+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  这个好好笑我靠
+2026-11-25T00:26:12.457+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 为什么舞动的洗碗海绵这么好笑
+2026-11-25T00:26:32.346+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-25T00:26:34.768+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 莫名其妙的就会好好笑
+2026-11-25T00:26:37.515+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 飞天狗
+2026-11-25T00:26:43.823+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 草
+2026-11-25T00:26:52.154+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 很多很奇怪的东西
+2026-11-25T00:27:34.721+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 好好笑……有一种完全不知道自己到底是进化了还是退化了的感觉
+2026-11-25T00:27:48.927+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 可能我变成单细胞外星人了（什）
+2026-11-25T00:27:56.724+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  进化…！
+2026-11-25T00:28:05.413+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  小脸通红
+2026-11-25T00:28:10.712+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 话说如果一直盘努努 不会变得黑黑的吗
+2026-11-25T00:28:13.272+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 去东北玩了吧
+2026-11-25T00:28:17.502+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我一直怕弄脏不敢多盘
+2026-11-25T00:28:24.802+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  好像会
+2026-11-25T00:28:29.548+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  笑死真的像冻得
+2026-11-25T00:28:33.367+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我的臭脸猫脸就有点黑
+2026-11-25T00:28:40.442+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  草
+2026-11-25T00:28:57.038+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 然后也不知道娃能不能洗或者晒
+2026-11-25T00:29:07.830+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 买了bbbs之后我每天洗手的次数都增加了
+2026-11-25T00:29:10.306+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:29:48.823+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我之前咨询的
+2026-11-25T00:30:14.583+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:30:18.657+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 这个好好笑…
+2026-11-25T00:30:40.981+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 就这么夹着耳朵草
+2026-11-25T00:30:42.442+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 晾干干
+2026-11-25T00:30:54.955+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 不然会变成滴水猫
+2026-11-25T00:31:14.025+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 总觉得是经历了这个
+2026-11-25T00:31:16.416+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-25T00:31:23.114+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我的bbbs脸上的水溶膜现在还在
+2026-11-25T00:31:23.705+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 淋了很大的雨
+2026-11-25T00:31:30.723+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 完全没有碰过水来着
+2026-11-25T00:31:41.676+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  可以用牙签之类的挑掉
+2026-11-25T00:31:46.750+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  图动起来发现是老鼠
+2026-11-25T00:31:48.958+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 草 
+2026-11-25T00:31:59.021+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我给臭脸猫脚皮就是这样去的
+2026-11-25T00:32:25.084+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  看起来像……肖申克的救鼠（悲）
+2026-11-25T00:32:29.985+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 那个海报
+2026-11-25T00:32:53.109+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 狐咪说可以沾水擦擦
+2026-11-25T00:33:02.694+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 不过我既没有擦也没有挑 草
+2026-11-25T00:33:04.713+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 那应该就是可以了
+2026-11-25T00:33:08.715+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 
+2026-11-25T00:33:15.708+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 让他这样好了我好像也不介意（？
+2026-11-25T00:33:19.674+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  没事啊感觉看照片也不是很明显
+2026-11-25T00:33:45.984+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  我好像前几天刷xhs刷到一个肖申克海报的制品来着
+2026-11-25T00:33:47.568+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: emmm
+2026-11-25T00:33:49.714+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 想不起来了
+2026-11-25T00:33:54.889+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 哦哦
+2026-11-25T00:33:58.302+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: gst那个是不是
+2026-11-25T00:34:01.869+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我也刷到了
+2026-11-25T00:34:02.051+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 对对
+2026-11-25T00:34:51.161+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 诶老大那你最后是怎么洗的
+2026-11-25T00:34:52.693+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 猫
+2026-11-25T00:35:05.441+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我用了柔顺剂
+2026-11-25T00:35:17.048+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 因为我没有买专门的棉花娃娃洗涤剂
+2026-11-25T00:35:32.761+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 因为我捡起来很快其实没有太脏
+2026-11-25T00:35:42.135+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 那天淘宝一通搜索感觉一些标了专门棉花娃娃清洗剂
+2026-11-25T00:35:47.665+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 不过我现在考虑买那个🤔
+2026-11-25T00:35:54.229+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 但是看起来好像也很草台的样子
+2026-11-25T00:36:02.698+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 是……
+2026-11-25T00:36:12.837+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:36:27.600+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 说起来呃很久以前我做过
+2026-11-25T00:36:28.847+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我找找
+2026-11-25T00:36:51.657+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:36:52.183+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T00:36:53.652+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 草
+2026-11-25T00:36:56.246+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 这个
+2026-11-25T00:37:04.623+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 但是我不记得我的模具还在不在…
+2026-11-25T00:37:18.621+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: （为啥老在开模做一些神秘的东西
+2026-11-25T00:37:23.392+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 哦哦哦啊啊啊啊啊
+2026-11-25T00:37:33.901+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 好可爱哈哈哈哈哈哈哈
+2026-11-25T00:38:05.261+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 洗点泡泡然后裂开（什）
+2026-11-25T01:12:56.820+0800	WARN	main	api/conn.go:417	relogin 0c7e91a3-4f61-4c8f-83db-757d0bfb42ad
+2026-11-25T01:13:09.353+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-25T01:13:29.202+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-25T01:13:30.211+0800	INFO	main	dice/platform_adapter_milky_helper.go:248	Milky 尝试连接
+2026-11-25T01:13:30.302+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-25T01:13:32.116+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 我去怎么一点了……明天有早八老大我先睡了
+2026-11-25T01:13:42.747+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 哦不…！
+2026-11-25T01:13:47.030+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 老大还是睡吧
+2026-11-25T01:13:52.166+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 我也差不多我八点半上班
+2026-11-25T01:13:53.605+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 希望我这样蛐蛐gst他能半夜进我梦里揍我（什）
+2026-11-25T01:14:07.563+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 好好老大早点休息
+2026-11-25T01:14:15.153+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息:  草居然还有官方洗浴套组…
+2026-11-25T01:14:20.818+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 好好
+2026-11-25T01:14:23.050+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的消息: 晚安老大
+2026-11-25T01:14:24.774+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息:  应该是有
+2026-11-25T01:14:27.882+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 晚安ww
+2026-11-25T01:14:39.566+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .bot about
+2026-11-25T01:14:39.571+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): SealDice 1.6.1+20260810
+Here's the status report: 供职于6个群，其中5个处于开启状态。
+群内工作状态: 关闭
+2026-11-25T01:14:40.674+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: SealDice 1.5.1+20251010
+最新版本: 1.6.1+20260810
+
+既是警督，也是海豹。当前负责676个群的掷骰任务。
+群内工作状态: 开启
+2026-11-25T01:14:40.978+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: SealDice 1.5.1-dev+20260704.0038079
+最新版本: 1.6.1+20260810
+
+供职于11个群，其中9个处于开启状态。
+群内工作状态: 关闭
+2026-11-25T01:14:41.699+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1135227274)内<豆浆过敏orz>(QQ:3814276063)的消息: 是那个鬼o拍卖小游戏拍到的
+2026-11-25T01:14:56.670+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/5) | 属性 0ms | EP 1ms (1个)
+2026-11-25T01:15:03.425+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的指令: .bot off
+2026-11-25T01:15:03.432+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): Solid copy, <Shadow 0-1>out.
+2026-11-25T01:15:26.672+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 4ms | 配置文件 0ms | 群组/玩家 3ms (群1/1, 玩家1/3) | 属性 0ms | EP 1ms (1个)
+2026-11-25T01:18:13.266+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的指令: .bot on
+2026-11-25T01:18:13.271+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): This is <Shadow 0-1>.
+2026-11-25T01:18:25.744+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1135227274)内<Vandring>(QQ:1621743346)的指令: .bot on
+2026-11-25T01:18:25.748+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1135227274): Three things you cannot outrun in this world, folks. Death, taxes, and me.
+2026-11-25T01:18:26.674+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/3) | 属性 0ms | EP 1ms (1个)
+2026-11-25T01:18:45.315+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的指令: .nn
+2026-11-25T01:18:45.317+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<花墙>(QQ:1648426940): .nn
+2026-11-25T01:18:46.439+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 你是Mondschmerz，确凿无疑。卷宗上有你的记录。
+2026-11-25T01:19:07.929+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 吔
+2026-11-25T01:19:15.404+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot on
+2026-11-25T01:19:15.410+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): Three things you cannot outrun in this world, folks. Death, taxes, and me.
+2026-11-25T01:19:26.677+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 5ms | 配置文件 0ms | 群组/玩家 3ms (群1/1, 玩家1/5) | 属性 0ms | EP 1ms (1个)
+2026-11-25T01:19:49.972+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的指令: 。nn
+2026-11-25T01:19:49.977+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 玩家的当前昵称为: <花墙>
+2026-11-25T01:19:51.188+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 你是Mondschmerz，确凿无疑。卷宗上有你的记录。
+2026-11-25T01:19:56.676+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 2ms | 配置文件 0ms | 群组/玩家 2ms (群1/1, 玩家1/5) | 属性 0ms | EP 0ms (1个)
+2026-11-25T01:20:10.303+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令:  .bot on
+2026-11-25T01:20:10.305+0800	INFO	main	dice/im_session.go:1644	忽略指令(骰子关闭/扩展关闭/未知指令): 来自群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346):  .bot on
+2026-11-25T01:20:11.704+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 双子分身复制器已启动。友情提示，我的全息投影可不挡子弹。
+2026-11-25T01:20:31.570+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 噢我刚反应过来
+2026-11-25T01:22:13.390+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 我是个
+2026-11-25T01:22:14.494+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 很好，你是的……不管那到底是什么东西。
+2026-11-25T01:22:19.752+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 
+2026-11-25T01:22:26.698+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 点头
+2026-11-25T01:22:28.055+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 警督跟随着你的点头频率。
+2026-11-25T01:22:29.392+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: ？
+2026-11-25T01:22:53.400+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: drugs
+2026-11-25T01:22:57.066+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 
+2026-11-25T01:23:08.290+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: drugs
+2026-11-25T01:23:08.800+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 彩六
+2026-11-25T01:23:09.637+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: sƃnɹp pᴉp ᴉ
+sƃnɹp ןɐǝp oʇ pǝsn ı
+2026-11-25T01:23:22.948+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: r6
+2026-11-25T01:23:26.816+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 你说的对但是2.5偷人是由育碧开发的彩虹瞎子游戏
+你将扮演在外面看不见里面里面看不见外面的干员完成你的反恐任务 在这里你可以邂逅到美丽的5速ash 鬼畜开镜2.5 还有416开局5杀的jäger​
+
+2026-11-25T01:23:28.781+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 去中心化
+2026-11-25T01:23:31.909+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: *维修人员留言：保存原图（2.9mb）后，将后缀名改为.zip并解压即可获得金曷城移植包。如解压失败请安装bandizip软件。
+2026-11-25T01:23:40.546+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 
+2026-11-25T01:23:52.172+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 捏捏
+2026-11-25T01:23:53.514+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: *投影消失在虚空中*
+2026-11-25T01:24:30.455+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .draw 单张塔罗牌
+2026-11-25T01:24:30.465+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 【8】力量（Strength，VIII）逆位:
+胆小，输给强者，经不起诱惑，屈服在权威与常识之下，没有实践便告放弃，虚荣，懦弱，没有耐性。
+2026-11-25T01:24:31.429+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 【9】隐者（The Hermit，IX)逆位:
+憎恨孤独，自卑，担心，幼稚思想，过于慎重导致失败，偏差，不宜旅行。
+2026-11-25T01:24:32.432+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 牌组未录入Gemini Replicator数据库。
+2026-11-25T01:24:56.693+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 3ms | 配置文件 0ms | 群组/玩家 1ms (群1/1, 玩家1/5) | 属性 0ms | EP 2ms (1个)
+2026-11-25T01:26:25.724+0800	INFO	main	dice/im_session.go:1417	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的指令: .draw 塔罗牌占卜
+2026-11-25T01:26:25.778+0800	INFO	main	dice/im_helpers.go:417	发给(群QQ-Group:1040821476): 列阵：凯尔特十字牌阵
+问题现状：【16】塔（The Tower，XVI)逆位:
+困境、内讧、紧迫的状态、状况不佳、趋于稳定、骄傲自大将付出代价、背水一战、分离的预感、爱情危机。
+障碍助力：【4】皇帝（The Emperor，IV)正位:
+光荣，权力，胜利，握有领导权，坚强的意志，达成目标，父亲的责任，精神上的孤单。
+理想状况：【17】星星（The Star，XVII)正位:
+前途光明、充满希望、想象力、创造力、幻想、满足愿望、水准提高、理想的对象、美好的恋情。
+基础条件：【7】战车（The Chariot，VII)逆位:
+争论失败，发生纠纷，阻滞，违返规则，诉诸暴力，顽固的男子，突然的失败，不良少年，挫折和自私自利。
+过去状况：【20】审判（Judgement，XX)逆位:
+一蹶不振、幻灭、隐瞒、坏消息、无法决定、缺少目标、没有进展、消除、恋恋不舍。
+未来发展：【5】教皇（The Hierophant，or the Pope，V)逆位:
+错误的讯息，恶意的规劝，上当，援助被中断，愿望无法达成，被人利用，被放弃。 
+自身现状：【4】皇帝（The Emperor，IV)逆位:
+幼稚，无力，独裁，撒娇任性，平凡，没有自信，行动力不足，意志薄弱，被支配。 
+周围环境：【1】魔术师（The Magician，I)逆位:
+意志力薄弱，起头难，走入错误的方向，知识不足，被骗和失败。
+希望恐惧：【14】节制（Temperance，XIV)正位:
+单纯、调整、平顺、互惠互利、好感转为爱意、纯爱、深爱。 
+最终结果：【13】死神（Death，XIII)逆位:
+抱有一线希望、起死回生、回心转意、摆脱低迷状态、挽回名誉、身体康复、突然改变计划、逃避现实、斩断情丝、与旧情人相逢。
+2026-11-25T01:26:26.703+0800	INFO	main	dice/config.go:2700	Save 完成，耗时统计: 总计 7ms | 配置文件 0ms | 群组/玩家 5ms (群1/1, 玩家1/5) | 属性 0ms | EP 2ms (1个)
+2026-11-25T01:26:27.101+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<KimKitsuragi [易掉线不建议用]>(QQ:3037559844)的消息: 列阵：四要素牌阵
+火（行动力）：【12】倒吊人（The Hanged Man，XII)逆位:
+无谓的牺牲、骨折、厄运、不够努力、处于劣势、任性、利己主义者、缺乏耐心、受惩罚、逃避爱情、没有结果的恋情。
+水（情感）：【6】恋人（The Lovers，VI)逆位:
+禁不起诱惑，纵欲过度，反覆无常，友情变淡，厌倦，争吵，华丽的打扮，优柔寡断。
+土（现实）：【18】月亮（The Moon，XVIII)逆位:
+逃脱骗局、解除误会、状况好转、预知危险、等待、正视爱情的裂缝。
+风（思想）：【11】正义（Justice，XI）逆位:
+失衡、偏见、纷扰、诉讼、独断专行、问心有愧、无法两全、表里不一、男女性格不合、情感波折、无视社会道德的恋情。
+2026-11-25T01:26:27.513+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Gemini Replicator>(QQ:3849344415)的消息: 牌组未录入Gemini Replicator数据库。
+2026-11-25T01:27:05.886+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<Vandring>(QQ:1621743346)的消息: 出结果之前这个自定义回复怎么写的…
+2026-11-25T02:55:18.767+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 不兑我刚一通操作Gemini
+2026-11-25T02:55:51.559+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 总之它现在应该暂不好使
+2026-11-25T02:56:01.961+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 但是这个点
+2026-11-25T02:56:08.714+0800	INFO	main	dice/im_session.go:1431	收到群(QQ-Group:1040821476)内<花墙>(QQ:1648426940)的消息: 我真要晕了
+2026-11-25T09:28:57.833+0800	INFO	main	dice/config.go:2605	自动保存
+2026-11-25T09:35:08.696+0800	WARN	main	api/conn.go:417	relogin 0c7e91a3-4f61-4c8f-83db-757d0bfb42ad
+2026-11-25T09:35:25.333+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-25T09:35:43.099+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-25T09:35:44.109+0800	INFO	main	dice/platform_adapter_milky_helper.go:248	Milky 尝试连接
+2026-11-25T09:35:44.198+0800	INFO	main	dice/config.go:2607	保存数据
+2026-11-25T09:43:19.172+0800	INFO	main	sealdice-core/main.go:53	程序即将退出，进行清理……
+2026-11-25T09:43:19.211+0800	INFO	main	dice/dice_attrs_manager.go:29	结束数据库保存程序...
+2026-11-25T09:43:19.216+0800	INFO	main	dice/dice_attrs_manager.go:190	正在执行最后一次数据保存...
+2026-11-25T09:43:19.325+0800	INFO	main	sealdice-core/main.go:53	程序即将退出，进行清理……

@@ -1,0 +1,65 @@
+enable: true
+interval: 0
+items:
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchMulti
+          value: Phillip|phillip|PHILLIP
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - Workplace manners, soldier.
+              - 1
+            - - Let's keep it professional, Shadow.
+              - 1
+            - - Nobody calls me that.
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchMulti
+          value: Graves|graves|GRAVES
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - Yup.
+              - 1
+            - - Something on your mind, Shadow?
+              - 1
+            - - I'm listening.
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchMulti
+          value: Commander|commander
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - Shadow 0-1 copy.
+              - 1
+            - - Got any good news?
+              - 1
+    - enable: true
+      conditions:
+        - condType: textMatch
+          matchType: matchMulti
+          value: Philip|philip
+      results:
+        - resultType: replyToSender
+          delay: 0
+          message:
+            - - You might wanna check your spelling first.
+              - 1
+name: ""
+author: []
+version: ""
+createTimestamp: 0
+updateTimestamp: 0
+desc: ""
+storeID: ""
+conditions: []
