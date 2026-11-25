@@ -1,0 +1,39 @@
+# Generated cache
+/cache/
+
+# Automatic backups
+/backups/
+*.bak
+
+# Runtime logs
+*.log
+
+# SQLite databases and associated files
+*.db
+*.db-wal
+*.db-shm
+
+# QQ account credentials and protocol sessions
+/data/default/extra/
+
+# Instance-specific configuration
+/data/dice.yaml
+/data/default/serve.yaml
+/data/default/advanced.yaml
+
+# Application lock
+/sealdice-lock.lock
+
+# Official application executables
+/sealdice-core.exe
+/lagrange/
+/milky/
+
+# Bundled reference resources
+/data/helpdoc/
+/data/names/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
